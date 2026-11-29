@@ -1,0 +1,34 @@
+{
+  "public_basis_aligned": {
+    "seed": 0,
+    "gradient_error": 6.767784148517169e-17,
+    "gradient_error_bound": 9.301192929813433e-16,
+    "gradient_norm_est": 0.035002328709815074,
+    "true_batch_loss_change": -0.0001215961858342693,
+    "estimated_batch_loss_change": -0.00012159618583426924,
+    "loss_error_bound": 2.473336205982557e-18,
+    "loss_error_bound_l2": 2.942677794752478e-18,
+    "certifies_descent": true
+  },
+  "random_low_rank": {
+    "seed": 1,
+    "gradient_error": 0.027912677023491952,
+    "gradient_error_bound": 0.521025620366613,
+    "gradient_norm_est": 0.004620028244849696,
+    "true_batch_loss_change": 6.377491462783689e-09,
+    "estimated_batch_loss_change": -2.106642230660671e-06,
+    "loss_error_bound": 0.00018828723201789752,
+    "loss_error_bound_l2": 0.00023656897022490832,
+    "certifies_descent": false
+  },
+  "counterexample_selection": "First seed in range(1000) with estimated decrease but actual increase; illustrative algebra only.",
+  "bit_accounting": {
+    "coded_labels_B": 1024,
+    "source_payload_bits": 512,
+    "sketch_answers_8_times_ceil_log2_Bplus1": 88,
+    "request_indices_if_needed": 80,
+    "example_additional_header_bits": 64,
+    "sketch_total_illustrative": 232,
+    "scope": "Mathematical repetition-code toy; common packet identity/coding/scrambler metadata excluded from both, unequal metadata must be added."
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "shared_clock_xT_interval": [
+    1.6,
+    2.4
+  ],
+  "independent_clock_xT_interval": [
+    1.3333333333333335,
+    8.000000000000002
+  ],
+  "after_calibration_xT_interval": [
+    1.95,
+    2.05
+  ],
+  "bare_port_composition_false_positive": true,
+  "finite_model_composition_checks": 600,
+  "example": {
+    "-1": {
+      "final_states": [
+        [
+          8,
+          2
+        ]
+      ],
+      "danger_at_x8": true
+    },
+    "0": {
+      "final_states": [
+        [
+          4,
+          1
+        ]
+      ],
+      "danger_at_x8": false
+    },
+    "1": {
+      "final_states": [
+        [
+          4,
+          1
+        ],
+        [
+          8,
+          2
+        ]
+      ],
+      "danger_at_x8": true
+    }
+  },
+  "scope": "Finite deterministic-velocity graph only; sanity check, not real-data validation or novelty evidence."
+}
