@@ -145,9 +145,9 @@
 | [2026-11-27-I10](2026-11-27.md#idea-10) | 在线接收机更新后，怎样重解释未完成HARQ的历史观测 | FastSET、接收机与协议接口 | [11月28日](2026-11-28.md#idea-10)：重读旧包已有直接近邻；缓存与更新准入待测，首检期限内收益及同预算迭代基线 |
 | [2026-11-27-I11](2026-11-27.md#idea-11) | 小型感知码怎样保持未见节点组合下的融合精度 | 协同感知与无线多跳传输 | [11月28日](2026-11-28.md#idea-11)：小码普适保证与窄max-plus独立峰版本被容量下界排除；真实需求与特征结构待测 |
 | [2026-11-27-I12](2026-11-27.md#idea-12) | 失败包缺失的接收链状态能否通过干预辨识并预测未测组合 | UWB并发与网络可观测性 | [11月28日](2026-11-28.md#idea-12)：补DW3000独立CIA诊断；撤回全缺失及单相位扫描保证，先核原生信息缺口 |
-| [2026-11-29-I13](2026-11-29-candidates.md#idea-13) | 能否在可恢复的物理状态边界复用真实芯片，保留虚拟节点各自历史 | 无线组网实验与硬件在环验证 | 待首验的机制假设：核对RIL、信道资源压缩和数字快照；先比常规复位、完整历史重放，未测硬件收益 |
-| [2026-11-29-I14](2026-11-29-candidates.md#idea-14) | 能否压缩带共同校准条件的可达关系，让新校准直接更新旧证据 | 协同感知与低开销消息 | 600项受限离散组合核对通过；共享误差基础版已被覆盖；须比联合集合与分隔集，另有一篇近邻全文待核 |
-| [2026-11-29-I15](2026-11-29-candidates.md#idea-15) | 能否用少量真实标签函数支持多个失败接收机核验本地更新 | FastSET类在线适应与多网关协作 | 梯度与有限步BCE界已核；实际公共函数结构和通信收益待测；32bit单包优先完整payload |
+| [2026-11-29-I13](2026-11-29-candidates.md#idea-13) | 能否在可恢复的物理状态边界复用真实芯片，保留虚拟节点各自历史 | 无线组网实验与硬件在环验证 | [11月30日更新](2026-11-30-candidates.md#idea-13)：2018近邻已实现硬件上下文复用；商用RF前史前提未测，不推荐立项；新增串行真实片段时间检查 |
+| [2026-11-29-I14](2026-11-29-candidates.md#idea-14) | 能否压缩带共同校准条件的可达关系，让新校准直接更新旧证据 | 协同感知与低开销消息 | [11月30日更新](2026-11-30-candidates.md#idea-14)：当前条件关系是通用变量消元结果的重排，表示版淘汰；600项旧检查仅验证受限正确性，另有近邻全文待核 |
+| [2026-11-29-I15](2026-11-29-candidates.md#idea-15) | 能否用少量真实标签函数支持多个失败接收机核验本地更新 | FastSET类在线适应与多网关协作 | [11月30日更新](2026-11-30-candidates.md#idea-15)：固定公共和式版被BPSK单参数检查淘汰；恒等式有效，公共低维前提不足，须比真标签与旁信息编码 |
 
 ## 耗时与用量测量
 
@@ -266,11 +266,24 @@
 | [2026-11-27 专项](2026-11-27.md) | 接收机、感知码与UWB直接近邻；新读Practical Rateless Set Reconciliation | 强基线、合成证据范围、完整成本、失败样本有效性 | 三个分级研究候选、[淘汰审查](2026-11-27-candidate-audit.md)、八个复算脚本及原创实验行文练习；不按四篇日常研读计数 |
 | [2026-11-28](2026-11-28.md) | Golden Sniffer、SUSS、Soar、Chronos（4篇） | 实验递进、收益与共享资源代价、分组归因、回退验证 | 四份英文训练、3项表达、I10–I12近邻和前提更新、容量与相位反例 |
 | [2026-11-29](2026-11-29.md) | AutoIOT、Algorithms for In-Place Consistent Network Update、AdvBoard、MPnP（4篇） | 固定评价器、各端可见状态、中间指标到任务、梯度路径与实际成本 | 完整英文改稿、公式与强基线检查、[研究候选审查](2026-11-29-candidates.md) |
+| [2026-11-30](2026-11-30.md) | Cellulars Go Underground、ZEROECG、Agua、C2Stack（4篇新读）；B²LoRa复读、EiCal方法补读 | 从现象到对照、分母与事件匹配、解释的核验、有限任务时长 | 完整英文训练、3项表达、图文冲突核对、[I13–I15新证据与去留](2026-11-30-candidates.md)、可复算首检 |
 
 ## 改稿案例检索
 
 | 维度 | 适用章节 | 改稿触发条件 | 具体改法 | 案例与来源 | 适用边界 |
 | --- | --- | --- | --- | --- | --- |
+| 实验递进、归因 | Evaluation | 解释图后直接宣称某模块修好了系统 | 将解释写成假设，固定其他变化，分别展示单因素与联合配置 | [Agua](2026-11-30-agua.md)，§5.2.3，Fig.9–10 | 整套配置收益归于整套配置；未运行对照写成计划 |
+| 实验组织、可信度 | Evaluation / Online adaptation | 一次成功学习轨迹被写成稳定收益 | 由单次、两端、动作规模到重复试验递进；在共同任务时长内核有效载荷与探索成本 | [C2Stack](2026-11-30-receiver.md#c2stack)，§V-D，Fig.12–16及原创任务算例 | 动作概率不等于网络收益；累计交付对照是本次训练提出的验证 |
+| 图文核对、实验范围 | Evaluation / Dataset | 图注与正文划分不同，接口回放被写成在线收益 | 用统一运行清单生成划分说明；分别写接口回放、现场实时性与闭环表现 | [C2Stack](2026-11-30-receiver.md#c2stack)，Fig.17–18 | 已核作者版冲突，正式终版未另下载核对 |
+| 指标定义、可信度 | Evaluation与图注 | 用输出一致率证明解释正确，或对任意类别编号比较CDF | 明确比较对象，检查类别重编号影响，增加对应任务核验 | [Agua](2026-11-30-agua.md)，Eq.11、Fig.11及四类算例 | 描述性一致、语义有效与因果归因需各自证据 |
+| 实验衔接、可信度 | Evaluation | 大规模部署突然出现，或其收益被归给单模块 | 先写匹配条件下的配置对照，再说明部署扩大了什么验证范围 | [Cellulars Go Underground](2026-11-30-wireless.md)，§6.3 | 同期群体对照不等于随机试验；模块需要独立切换对照 |
+| 指标定义、图文配合 | 分阶段收益、消融 | “进一步降低”未给分母，或记录/批次混用 | 并列绝对值，分开原基线归一化增量与相对剩余量下降 | [Cellulars Go Underground](2026-11-30-wireless.md)，Fig.9–11及22/14/9复算 | 图示数已取整；不同应用集合与统计单位分开解释 |
+| 论证、图文搭配 | 方法动机、微基准 | 从带噪图直接跳到故障原因和设计参数 | 接控制操作、独立观测位置和共同时间结构，再写设计约束 | [ZEROECG](2026-11-30-sensing.md)，§3.2，Fig.8–11 | 需要实际对照与测量；原文数值不能移植为用户结果 |
+| 指标定义、读图 | 并发实验、扩展性 | 数量比代表事件质量，或只看已恢复样本误差 | 核事件匹配、过滤与分母，联合读交付结果和误差，保留非单调点 | [ZEROECG](2026-11-30-sensing.md)，Eq.20、Fig.17及QRS算例 | 图中非单调原因仍需事件数据核查 |
+| 实验设计、归因 | 合并/恢复实验 | 多收到输入被写成同资源处理更好 | 先比共同输入数，再解释曲线终点，模块归因交给固定输入的消融 | [B²LoRa复读](2026-11-30-receiver.md)，Fig.12、14 | 同数量仍可能不同质量；没有固定集合就保留该条件 |
+| 实验解释、图文配合 | 参数敏感性 | 检测率上升直接写成整体可靠性提升 | 并列检测和解码指标；用固定样本对照核新增弱包影响 | [B²LoRa复读](2026-11-30-receiver.md)，Fig.15及等权合并算例 | 新增包导致退步是待核机制，算例不是论文复现 |
+| 实验衔接 | Evaluation | 校准自洽直接跳到任务收益 | 分别检验已知输入重建、新输出预测与实际任务误差 | [EiCal方法补读](2026-11-30-receiver.md)，§5.1–5.2 | WiNTECH workshop材料；自洽不代替未见配置测试 |
+| 指标与图文 | Robustness | 全局相似度掩盖关键局部失配 | 定义任务邻域，并列整体相似度和邻域内最差指标 | [EiCal方法补读](2026-11-30-receiver.md)，§5.3.2，Fig.7–8 | 明确邻域和聚合，射频代理指标不等于端到端吞吐量 |
 | 实验设计、指标定义 | Evaluation | 自动调参改变评分规则，分数无法横向比较 | 固定记录集、期限、失败分母及重试计费；分开开发集选择和独立测试 | [AutoIOT](2026-11-29-autoiot.md)，§6.2.1及原创协议评价段 | 允许优化的参数由当前任务定义决定 |
 | 篇章、实验衔接 | Evaluation | 能执行与有效果混成同一个成功率 | 先报告可执行比例，再定义达到任务目标所需的工作量 | [AutoIOT](2026-11-29-autoiot.md)，§6.4 ESR/AIR | 指标分母和迭代单位分别定义 |
 | 系统模型、协议论证 | Design | 中心发出命令被直接写成所有叶已执行 | 按各端可观察事件给动作和未收事件处理 | [一致更新](2026-11-29-wireless.md)，§2.3 | 有线可靠marker条件不能默认迁移到无线广播 |
@@ -1019,6 +1032,11 @@
 
 | 收录日期 | 会议 | 论文 | DOI 或会议索引 |
 | --- | --- | --- | --- |
+| [2026-11-30](2026-11-30-agua.md) | SIGCOMM 2025 | Agua: A Concept-Based Explainer for Learning-Enabled Systems | [10.1145/3718958.3754341](https://doi.org/10.1145/3718958.3754341) |
+| [2026-11-30](2026-11-30-wireless.md) | MobiCom 2026 | Cellulars Go Underground: Practical Obstacles and Effective Mitigation | [10.1145/3795866.3796696](https://doi.org/10.1145/3795866.3796696) |
+| [2026-11-30](2026-11-30-sensing.md) | MobiCom 2024 | ZEROECG: Zero-Sensation ECG Monitoring By Exploring RFID MOSFET | [10.1145/3636534.3690690](https://doi.org/10.1145/3636534.3690690) |
+| [2026-11-30](2026-11-30-receiver.md#c2stack) | MobiCom 2026 | Designing, Deployment and Field Testing of C2Stack for Networked Intelligent Software-Defined UAVs | [10.1145/3795866.3844158](https://doi.org/10.1145/3795866.3844158) |
+| [2026-11-30](2026-11-30-receiver.md) | WiNTECH 2024（方法补读，不计主会篇数） | Zero-Shot Accurate mmWave Antenna Array Calibration in the Wild | [10.1145/3636534.3697323](https://doi.org/10.1145/3636534.3697323) |
 | [2026-11-29](2026-11-29-autoiot.md) | MobiCom 2025 | AutoIOT: LLM-Driven Automated Natural Language Programming for AIoT Applications | [10.1145/3680207.3723486](https://doi.org/10.1145/3680207.3723486) |
 | [2026-11-29](2026-11-29-wireless.md) | SIGCOMM 2024 | Algorithms for In-Place, Consistent Network Update | [10.1145/3651890.3672266](https://doi.org/10.1145/3651890.3672266) |
 | [2026-11-29](2026-11-29-sensing.md) | MobiCom 2024 | Malicious Attacks against Multi-Sensor Fusion in Autonomous Driving | [10.1145/3636534.3649372](https://doi.org/10.1145/3636534.3649372) |
@@ -1052,7 +1070,7 @@
 | [2026-11-09](2026-11-09.md) | MobiCom 2024 | Hydra: Exploiting Multi-Bounce Scattering for Beyond-Field-of-View mmWave Radar | [10.1145/3636534.3690710](https://doi.org/10.1145/3636534.3690710) |
 | [2026-11-10](2026-11-10.md) | SIGCOMM 2025 | Making Cellular Networks More Efficient By Roaming-in-Place（RinP） | [10.1145/3718958.3750538](https://doi.org/10.1145/3718958.3750538) |
 | [2026-11-10](2026-11-10.md) | MobiCom 2024 | SiWiS: Fine-grained Human Detection Using Single WiFi Device | [10.1145/3636534.3690703](https://doi.org/10.1145/3636534.3690703) |
-| [2026-11-10](2026-11-10.md) | MobiCom 2025 | B²LoRa: Boosting LoRa Transmission for Satellite-IoT Systems with Blind Coherent Combining | [10.1145/3680207.3723463](https://doi.org/10.1145/3680207.3723463) |
+| [2026-11-10](2026-11-10.md)；[11-30复读](2026-11-30-receiver.md) | MobiCom 2025 | B²LoRa: Boosting LoRa Transmission for Satellite-IoT Systems with Blind Coherent Combining | [10.1145/3680207.3723463](https://doi.org/10.1145/3680207.3723463) |
 | [2026-11-10](2026-11-10.md) | MobiCom 2025 | CGMM: Non-Invasive Continuous Glucose Monitoring in Wearables Using Metasurfaces | [10.1145/3680207.3723474](https://doi.org/10.1145/3680207.3723474) |
 | [2026-11-10 加读1](2026-11-10-sprint-01.md#1-utrack3d-从状态依赖解释反馈设计) | MobiSys 2024 | UTrack3D: 3D Tracking Using Ultra-wideband (UWB) Radios | [10.1145/3643832.3661881](https://doi.org/10.1145/3643832.3661881) |
 | [2026-11-10 加读1](2026-11-10-sprint-01.md#2-radarize-用可观测信息组织系统分工) | MobiSys 2024 | Radarize: Enhancing Radar SLAM with Generalizable Doppler-Based Odometry | [10.1145/3643832.3661871](https://doi.org/10.1145/3643832.3661871) |

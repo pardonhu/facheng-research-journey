@@ -1,0 +1,53 @@
+{
+  "description": "Exact arithmetic for hypothetical finite-state encodings; not measured network traffic or a lower bound.",
+  "dense_bitpacked_relations": [
+    {
+      "ports": 2,
+      "time_bins": 8,
+      "speed_bins": 2,
+      "regions": 9,
+      "states": 32,
+      "dense_relation_bytes": 1152
+    },
+    {
+      "ports": 2,
+      "time_bins": 16,
+      "speed_bins": 3,
+      "regions": 9,
+      "states": 96,
+      "dense_relation_bytes": 10368
+    },
+    {
+      "ports": 2,
+      "time_bins": 32,
+      "speed_bins": 5,
+      "regions": 9,
+      "states": 320,
+      "dense_relation_bytes": 115200
+    },
+    {
+      "ports": 2,
+      "time_bins": 32,
+      "speed_bins": 5,
+      "regions": 81,
+      "states": 320,
+      "dense_relation_bytes": 1036800
+    },
+    {
+      "ports": 2,
+      "time_bins": 32,
+      "speed_bins": 5,
+      "regions": 729,
+      "states": 320,
+      "dense_relation_bytes": 9331200
+    }
+  ],
+  "qrs_counterexample": {
+    "true_events": 10,
+    "estimated_events": 10,
+    "matched_events": 7,
+    "count_ratio_percent": 100,
+    "precision_percent": 70,
+    "recall_percent": 70
+  }
+}
