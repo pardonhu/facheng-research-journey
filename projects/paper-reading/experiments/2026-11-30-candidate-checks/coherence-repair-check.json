@@ -1,0 +1,22 @@
+{
+  "old_only": {
+    "true_frequency_residual": 0.0,
+    "aliased_frequency_residual": 7.4263858655571814e-31
+  },
+  "one_new_phase_sample": {
+    "true_frequency_residual": 2.4651903288156624e-32,
+    "aliased_frequency_residual": 7.672904898438748e-31
+  },
+  "new_coherent_pair_1ms": {
+    "true_frequency_residual": 2.77333911991762e-32,
+    "aliased_frequency_residual": 2.0
+  },
+  "new_coherent_pair_2ms": {
+    "true_frequency_residual": 2.77333911991762e-32,
+    "aliased_frequency_residual": 8.170738529763402e-29
+  },
+  "all_samples_independent": {
+    "true_frequency_residual": 2.79741324422246e-32,
+    "aliased_frequency_residual": 2.5614868260350237e-32
+  }
+}
