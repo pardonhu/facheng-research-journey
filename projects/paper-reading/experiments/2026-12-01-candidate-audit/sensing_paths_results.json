@@ -1,0 +1,116 @@
+{
+  "scope": "synthetic complex-field identifiability; no hardware, ray tracing, or paper reproduction",
+  "seed": 20261201,
+  "trials": 3000,
+  "doppler_grid_size": 256,
+  "static_mixture": {
+    "two_state_four_slots": {
+      "rank": 2,
+      "max_coefficient_error": 0.10000000000000031
+    },
+    "linear_four_state": {
+      "rank": 3,
+      "max_coefficient_error": 2.2887833992611187e-16
+    },
+    "permuted_four_state": {
+      "rank": 3,
+      "max_coefficient_error": 2.3263411494723067e-16
+    },
+    "fixed_random_four_phase": {
+      "rank": 3,
+      "max_coefficient_error": 6.211358232097123e-16
+    }
+  },
+  "two_state_static_alias_max_error": 2.220446049250313e-16,
+  "linear_code_doppler_alias_max_error": 7.301351988545592e-16,
+  "curvature_phase_radians": {
+    "0": -2.7440598258596625e-17,
+    "1": 1.5707963267948966,
+    "2": 3.141592653589793
+  },
+  "monte_carlo": {
+    "two_state_four_slots": [
+      {
+        "snr_db": 0,
+        "unique_correct_fraction": 0.0,
+        "unresolved_fraction": 1.0
+      },
+      {
+        "snr_db": 10,
+        "unique_correct_fraction": 0.0,
+        "unresolved_fraction": 1.0
+      },
+      {
+        "snr_db": 20,
+        "unique_correct_fraction": 0.0,
+        "unresolved_fraction": 1.0
+      }
+    ],
+    "linear_four_state": [
+      {
+        "snr_db": 0,
+        "unique_correct_fraction": 0.0,
+        "unresolved_fraction": 1.0
+      },
+      {
+        "snr_db": 10,
+        "unique_correct_fraction": 0.0,
+        "unresolved_fraction": 1.0
+      },
+      {
+        "snr_db": 20,
+        "unique_correct_fraction": 0.0,
+        "unresolved_fraction": 1.0
+      }
+    ],
+    "permuted_four_state": [
+      {
+        "snr_db": 0,
+        "unique_correct_fraction": 0.528,
+        "unresolved_fraction": 0.0
+      },
+      {
+        "snr_db": 10,
+        "unique_correct_fraction": 0.9976666666666667,
+        "unresolved_fraction": 0.0
+      },
+      {
+        "snr_db": 20,
+        "unique_correct_fraction": 1.0,
+        "unresolved_fraction": 0.0
+      }
+    ],
+    "fixed_random_four_phase": [
+      {
+        "snr_db": 0,
+        "unique_correct_fraction": 0.5176666666666667,
+        "unresolved_fraction": 0.0
+      },
+      {
+        "snr_db": 10,
+        "unique_correct_fraction": 0.985,
+        "unresolved_fraction": 0.0
+      },
+      {
+        "snr_db": 20,
+        "unique_correct_fraction": 1.0,
+        "unresolved_fraction": 0.0
+      }
+    ]
+  },
+  "acceleration_phase_radians": {
+    "0": 1.5707963267948966,
+    "0.1": 1.7707963267948963,
+    "0.4": 2.370796326794897
+  },
+  "arbitrary_phase_alias_max_error": 8.005932084973443e-16,
+  "limits": [
+    "single resolved path for Doppler tests",
+    "constant amplitude and coherent LO",
+    "uniform scalar reflector phase for every visit",
+    "orders 0..2",
+    "all methods know code and Doppler range",
+    "on-grid Doppler",
+    "random phase is a strong same-information comparator, not an ablation"
+  ]
+}

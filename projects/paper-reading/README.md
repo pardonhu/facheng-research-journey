@@ -151,6 +151,9 @@
 | [2026-11-30-I16](2026-11-30-idea-network-new.md) | 短包归属与局部并发判断的新增构造筛查 | 无线组网 | 当前构造淘汰：CRC身份已有实现；显式6字节基线便宜；Mambas已有全组约束，不计过关新方案 |
 | [2026-11-30-I17](2026-11-30-idea-sensing-new.md#idea-17) | 射频状态改变后，一次感知服务是否交付可共同使用的观测 | 网络化感知 | 问题储备，独立机制待定：已有相干修复、测量组与雷达任务调度；先测简单强基线仍未解决的真实情形 |
 | [2026-11-30-I18](2026-11-30-idea-receiver-new.md#idea-18) | 前端更新后减少后端训练的机制审查 | FastSET与在线接收机 | 当前构造淘汰：精确逆补偿恢复原错误；拼接、单步贝叶斯和标签去噪已有直接近邻 |
+| [2026-12-01-I19](2026-12-01-wireless.md) | 固定小补帧菜单的投影反馈能否保留联合恢复决策并降低完整成本 | 实时无线组播与短反馈 | 243,880次增秩、4,489次批决策核查一致；须比MDS秩反馈、CCACK并计菜单成本；近期IDNC正文仍待核 |
+| [2026-12-01-I20](2026-12-01-sensing-candidate.md) | 未知运动下识别同一可控面的重复访问，分开共同镜像解释 | 协同感知与传播诊断 | 已有精确混淆反例及合成首检；MEPR主文已核，随机码同样有效；完整鬼影实验与部分近邻正文待核 |
+| [2026-12-01-I21](2026-12-01-systems.md) | 根据各端下一接收前的处理窗口选择共同创新编码行 | 无线可靠交付与节点计算 | 优先做完整序列首检；RREF下已找到同总工作、不同峰值例，需计基维护、反馈、源端和后续解码 |
 
 本轮追加的[三个方向查新结果](2026-11-30-new-idea-screening.md)尚未形成三个通过审查的新方案。I16–I18为跟踪编号，不代表推荐立项。
 
@@ -272,11 +275,21 @@
 | [2026-11-28](2026-11-28.md) | Golden Sniffer、SUSS、Soar、Chronos（4篇） | 实验递进、收益与共享资源代价、分组归因、回退验证 | 四份英文训练、3项表达、I10–I12近邻和前提更新、容量与相位反例 |
 | [2026-11-29](2026-11-29.md) | AutoIOT、Algorithms for In-Place Consistent Network Update、AdvBoard、MPnP（4篇） | 固定评价器、各端可见状态、中间指标到任务、梯度路径与实际成本 | 完整英文改稿、公式与强基线检查、[研究候选审查](2026-11-29-candidates.md) |
 | [2026-11-30](2026-11-30.md) | Cellulars Go Underground、ZEROECG、Agua、C2Stack（4篇新读）；B²LoRa复读、EiCal方法补读 | 从现象到对照、分母与事件匹配、解释的核验、有限任务时长 | 完整英文训练、3项表达、[I13–I15更新](2026-11-30-candidates.md)、[I16–I18追加查新](2026-11-30-new-idea-screening.md)、可复算首检 |
+| [2026-12-01](2026-12-01.md) | InstMeter、Multi-Antenna Quantum Receiver（2篇新主会）；CCACK、Splash、Sung、Fiandrotti、TSNC、MEPR等直接近邻专项 | 中间指标到完整任务、联合关系、动态混淆、优化基线反证 | [I19–I21三个候选](2026-12-01.md)、3组原创可运行首检、英文实验改稿与3项表达；部分近邻全文缺口逐项记录 |
 
 ## 改稿案例检索
 
 | 维度 | 适用章节 | 改稿触发条件 | 具体改法 | 案例与来源 | 适用边界 |
 | --- | --- | --- | --- | --- | --- |
+| 实验递进、指标对应 | Evaluation | 预测误差或帧数直接推出业务收益 | 在下一段固定其余流程，测所选方案完整任务结果并计约束违规 | [InstMeter](2026-12-01-systems.md)，§5.2–5.3，Fig.13–14 | 决策实验必须实际存在，不能靠润色补结果 |
+| 机制归因、强基线 | 方法与消融 | 发射稀疏度代表各接收端计算峰值 | 同时列逐端工作、基维护和整段序列；给基线同样的RREF与分片处理 | [I21算例及直接近邻](2026-12-01-systems.md) | 一次行XOR计数不等于MCU耗时或完整收益 |
+| 实验论证、图文配合 | Evaluation | 总体吞吐提升直接归因于压缩反馈 | 接完整状态参照和内部发送次数，分开效果、信息近似与工作量 | [CCACK](2026-12-01-wireless.md)，PDF p.9 Fig.5–6、p.13 Fig.10 | 完整状态参照的部署成本另计 |
+| 系统模型、联合效果 | Design与正确性 | 每个补帧有效被写成一批补帧足够 | 构造同单项反馈而联合增秩不同的状态，再定义需保留的关系 | [I19原创反例](2026-12-01-wireless.md)及Sung子空间判定 | 代数增秩条件不保证无线收包与文件校验 |
+| 结果解释、异常数据 | Evaluation | 用补帧数量独立解释整网完成时间 | 同列未完成节点、局部恢复工作和最终完成时刻，保留相反趋势 | [Splash](2026-12-01-closest-baselines.md)，§5.2 Table 6 | 单行对照不证明唯一因果 |
+| 资源公平性 | Related Work与Evaluation | 暂停应用的分发结果直接比较持续业务方案 | 明确应用、中断、接收机会及计时终点，再选择共同指标 | [Splash](2026-12-01-closest-baselines.md)，§5.1 | 条件差异本身不构成新机制 |
+| 实验归因、图文 | Evaluation | 整机提升被全部归给一个模块 | 原始观测、任务结果和系统内部改变依次给证据，主语对齐改变配置 | [量子接收](2026-12-01-sensing.md)，§6.1.2/6.1.4，Fig.12/14 | 模块归因需要对应受控比较 |
+| 系统模型、观测条件 | Method与Discussion | 不同时刻的测量写成同时存在的阵列 | 标位置、频率、时间和共享未知量，交代等价条件及实际采集耗时 | [量子接收](2026-12-01-sensing.md)，式4/9及§8 | 量子硬件条件不直接迁移至商用UWB |
+| 指标定义、可信度 | 感知Evaluation | 只报正确识别样本的定位精度 | 先定义统计集合，再并列路径识别率、误接受与误删除 | [鬼影近邻及I20](2026-12-01-sensing-candidate.md)，TSP §V-B | 合成单径辨识率不替代完整目标检测 |
 | 研究动机、成本定义 | Introduction / Design | 用新增字段占载荷比例推断系统代价很大 | 保留固定前导与处理时间，以完整方案和整批目标核算；明确计算未包含的成本 | [短包归属筛查](2026-11-30-idea-network-new.md)，6字节与300帧原创核算 | 纯空中增量不替代完整硬件耗时 |
 | 近邻比较、贡献定位 | Related work / Motivation | 只读早期近似，遗漏后续精确约束或回退 | 沿完整方法核对每一步，将剩余失败具体到最终输出 | [Mambas追加核查](2026-11-30-idea-network-new.md)，§6.1与§6.4 | 抽象目标函数例不是实际阵列反例 |
 | 实验变量、因果解释 | Evaluation / Training data | 把真实数据混合比例变化写成数据量变化 | 分开不同样本数、混合权重和重复次数，再解释性能差异 | [OTA监督核查](2026-11-30-idea-receiver-new.md#idea-18)，§III-E、§V-F | 未运行新的用户模型实验 |
@@ -1040,6 +1053,17 @@
 
 | 收录日期 | 会议 | 论文 | DOI 或会议索引 |
 | --- | --- | --- | --- |
+| [2026-12-01](2026-12-01-systems.md) | MobiCom 2026 | InstMeter: An Instruction-Level Method to Predict Energy and Latency of DL Model Inference on MCUs | [10.1145/3795866.3796672](https://doi.org/10.1145/3795866.3796672) |
+| [2026-12-01](2026-12-01-sensing.md) | MobiCom 2025 | Multi-Antenna Quantum Receiver: A Leap Beyond Angle Estimation Constraints | [10.1145/3680207.3765250](https://doi.org/10.1145/3680207.3765250) |
+| [2026-12-01](2026-12-01-wireless.md) | IEEE/ACM ToN 2011，直接近邻 | Efficient Network-Coding-Based Opportunistic Routing Through Cumulative Coded Acknowledgments | [10.1109/TNET.2011.2111382](https://doi.org/10.1109/TNET.2011.2111382) |
+| [2026-12-01](2026-12-01-systems.md) | IEEE TIT 2016，直接近邻 | Linear Network Coding for Erasure Broadcast Channel With Feedback: Complexity and Algorithms | [10.1109/TIT.2016.2536612](https://doi.org/10.1109/TIT.2016.2536612) |
+| [2026-12-01](2026-12-01-systems.md) | ICASSP 2013，直接近邻 | Feedback-driven network coding for cooperative video streaming | [10.1109/ICASSP.2013.6638330](https://doi.org/10.1109/ICASSP.2013.6638330) |
+| [2026-12-01](2026-12-01-systems.md) | VTC Fall 2014，直接近邻 | On-the-fly Overlapping of Sparse Generations: A Tunable Sparse Network Coding Perspective | [10.1109/VTCFall.2014.6966091](https://doi.org/10.1109/VTCFall.2014.6966091) |
+| [2026-12-01](2026-12-01-wireless.md) | Entropy 2026，直接近邻 | BATS Code Decoding Method Based on Left-Nullspace-Guided Rank-Completion Feedback | [10.3390/e28080929](https://doi.org/10.3390/e28080929) |
+| [2026-12-01](2026-12-01-sensing-candidate.md) | IEEE TSP 2024，直接近邻 | Detection of Ghost Targets for Automotive Radar in the Presence of Multipath | [10.1109/TSP.2024.3384750](https://doi.org/10.1109/TSP.2024.3384750) |
+| [2026-12-01](2026-12-01-sensing-candidate.md) | Advanced Science 2026，直接近邻 | Metasurface-Enabled Active-Like Passive Radar | [10.1002/advs.75629](https://doi.org/10.1002/advs.75629) |
+| [2026-12-01](2026-12-01-closest-baselines.md) | NSDI 2013，直接近邻 | Splash: Fast Data Dissemination with Constructive Interference in Wireless Sensor Networks | [作者全文](https://www.comp.nus.edu.sg/~chanmc/papers/splash_nsdi13.pdf) |
+| [2026-12-01](2026-12-01-closest-baselines.md) | SenSys 2015，部分方法核验 | When Pipelines Meet Fountain: Fast Data Dissemination in Wireless Sensor Networks | [10.1145/2809695.2809721](https://doi.org/10.1145/2809695.2809721) |
 | [2026-11-30](2026-11-30-agua.md) | SIGCOMM 2025 | Agua: A Concept-Based Explainer for Learning-Enabled Systems | [10.1145/3718958.3754341](https://doi.org/10.1145/3718958.3754341) |
 | [2026-11-30](2026-11-30-wireless.md) | MobiCom 2026 | Cellulars Go Underground: Practical Obstacles and Effective Mitigation | [10.1145/3795866.3796696](https://doi.org/10.1145/3795866.3796696) |
 | [2026-11-30](2026-11-30-sensing.md) | MobiCom 2024 | ZEROECG: Zero-Sensation ECG Monitoring By Exploring RFID MOSFET | [10.1145/3636534.3690690](https://doi.org/10.1145/3636534.3690690) |

@@ -1,0 +1,408 @@
+{
+  "provenance": "Original constructed coefficient examples; no device measurements",
+  "cost_definition": "One XOR of an existing coefficient row; fixed highest-pivot-first order",
+  "limitations": [
+    "No MCU timing, payload timing, feedback traffic, or radio-loss measurements",
+    "Full-sequence cost and alternative decoding algorithms are not evaluated",
+    "Second example produces different residuals, so later work may differ"
+  ],
+  "example_1_ref_advantage_removed_by_rref": {
+    "source_symbols": 6,
+    "bases": [
+      [
+        52,
+        19,
+        13,
+        3,
+        1
+      ],
+      [
+        45,
+        20,
+        4,
+        2,
+        1
+      ],
+      [
+        48,
+        19,
+        15,
+        7,
+        2
+      ],
+      [
+        57,
+        16,
+        9,
+        4,
+        2
+      ]
+    ],
+    "rref_bases": [
+      [
+        36,
+        16,
+        12,
+        2,
+        1
+      ],
+      [
+        40,
+        16,
+        4,
+        2,
+        1
+      ],
+      [
+        33,
+        17,
+        8,
+        5,
+        2
+      ],
+      [
+        32,
+        16,
+        9,
+        4,
+        2
+      ]
+    ],
+    "one_time_rref_maintenance_xors": [
+      5,
+      3,
+      5,
+      2
+    ],
+    "all_common_innovative_ref": [
+      {
+        "value": 24,
+        "bits": "011000",
+        "weight": 2,
+        "row_xors": [
+          4,
+          2,
+          4,
+          2
+        ],
+        "sum_row_xors": 12,
+        "max_row_xors": 4,
+        "residuals": [
+          4,
+          8,
+          1,
+          1
+        ]
+      },
+      {
+        "value": 26,
+        "bits": "011010",
+        "weight": 3,
+        "row_xors": [
+          2,
+          3,
+          3,
+          3
+        ],
+        "sum_row_xors": 11,
+        "max_row_xors": 3,
+        "residuals": [
+          4,
+          8,
+          1,
+          1
+        ]
+      },
+      {
+        "value": 49,
+        "bits": "110001",
+        "weight": 3,
+        "row_xors": [
+          2,
+          2,
+          1,
+          2
+        ],
+        "sum_row_xors": 7,
+        "max_row_xors": 2,
+        "residuals": [
+          4,
+          8,
+          1,
+          1
+        ]
+      },
+      {
+        "value": 51,
+        "bits": "110011",
+        "weight": 4,
+        "row_xors": [
+          2,
+          3,
+          2,
+          3
+        ],
+        "sum_row_xors": 10,
+        "max_row_xors": 3,
+        "residuals": [
+          4,
+          8,
+          1,
+          1
+        ]
+      }
+    ],
+    "all_common_innovative_rref": [
+      {
+        "value": 24,
+        "bits": "011000",
+        "weight": 2,
+        "row_xors": [
+          2,
+          1,
+          2,
+          2
+        ],
+        "sum_row_xors": 7,
+        "max_row_xors": 2,
+        "residuals": [
+          4,
+          8,
+          1,
+          1
+        ]
+      },
+      {
+        "value": 26,
+        "bits": "011010",
+        "weight": 3,
+        "row_xors": [
+          3,
+          2,
+          3,
+          3
+        ],
+        "sum_row_xors": 11,
+        "max_row_xors": 3,
+        "residuals": [
+          4,
+          8,
+          1,
+          1
+        ]
+      },
+      {
+        "value": 49,
+        "bits": "110001",
+        "weight": 3,
+        "row_xors": [
+          3,
+          3,
+          2,
+          2
+        ],
+        "sum_row_xors": 10,
+        "max_row_xors": 3,
+        "residuals": [
+          4,
+          8,
+          1,
+          1
+        ]
+      },
+      {
+        "value": 51,
+        "bits": "110011",
+        "weight": 4,
+        "row_xors": [
+          4,
+          4,
+          3,
+          3
+        ],
+        "sum_row_xors": 14,
+        "max_row_xors": 4,
+        "residuals": [
+          4,
+          8,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  "example_2_peak_difference_with_rref": {
+    "source_symbols": 7,
+    "bases": [
+      [
+        70,
+        35,
+        18,
+        8
+      ],
+      [
+        42,
+        16,
+        1
+      ],
+      [
+        20,
+        10,
+        1
+      ],
+      [
+        34,
+        8,
+        6,
+        1
+      ],
+      [
+        64,
+        32,
+        8,
+        4,
+        1
+      ],
+      [
+        33,
+        16
+      ],
+      [
+        64,
+        36,
+        2,
+        1
+      ]
+    ],
+    "all_common_innovative_count": 60,
+    "minimum_weight": 2,
+    "minimum_peak_among_minimum_weight": 2,
+    "all_minimum_weight_candidates": [
+      {
+        "value": 24,
+        "bits": "0011000",
+        "weight": 2,
+        "row_xors": [
+          2,
+          1,
+          2,
+          1,
+          1,
+          1,
+          0
+        ],
+        "sum_row_xors": 8,
+        "max_row_xors": 2,
+        "residuals": [
+          2,
+          8,
+          6,
+          16,
+          16,
+          8,
+          24
+        ]
+      },
+      {
+        "value": 48,
+        "bits": "0110000",
+        "weight": 2,
+        "row_xors": [
+          2,
+          2,
+          1,
+          1,
+          1,
+          2,
+          1
+        ],
+        "sum_row_xors": 10,
+        "max_row_xors": 2,
+        "residuals": [
+          1,
+          10,
+          36,
+          18,
+          16,
+          1,
+          20
+        ]
+      },
+      {
+        "value": 80,
+        "bits": "1010000",
+        "weight": 2,
+        "row_xors": [
+          2,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "sum_row_xors": 7,
+        "max_row_xors": 2,
+        "residuals": [
+          4,
+          64,
+          68,
+          80,
+          16,
+          64,
+          16
+        ]
+      }
+    ],
+    "selected_sparse_candidate": {
+      "value": 80,
+      "bits": "1010000",
+      "weight": 2,
+      "row_xors": [
+        2,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "sum_row_xors": 7,
+      "max_row_xors": 2,
+      "residuals": [
+        4,
+        64,
+        68,
+        80,
+        16,
+        64,
+        16
+      ]
+    },
+    "selected_balanced_candidate": {
+      "value": 22,
+      "bits": "0010110",
+      "weight": 3,
+      "row_xors": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "sum_row_xors": 7,
+      "max_row_xors": 1,
+      "residuals": [
+        4,
+        6,
+        2,
+        16,
+        18,
+        6,
+        20
+      ]
+    }
+  }
+}

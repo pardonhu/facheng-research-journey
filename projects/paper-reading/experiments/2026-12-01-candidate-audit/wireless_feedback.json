@@ -1,0 +1,52 @@
+{
+  "scope": "Original exact GF(2) finite enumeration, no radio or timing claims",
+  "counterexample_menu": [
+    "1000",
+    "0100"
+  ],
+  "counterexample": [
+    {
+      "received_rows": [
+        "1100",
+        "0011"
+      ],
+      "rank": 2,
+      "decoded_original_indices": [],
+      "single_packet_innovation": [
+        1,
+        1
+      ],
+      "joint_rank_gain": 1,
+      "projected_feedback_rows": [
+        "11"
+      ]
+    },
+    {
+      "received_rows": [
+        "1101",
+        "0011"
+      ],
+      "rank": 2,
+      "decoded_original_indices": [],
+      "single_packet_innovation": [
+        1,
+        1
+      ],
+      "joint_rank_gain": 2,
+      "projected_feedback_rows": [
+        "10",
+        "01"
+      ]
+    }
+  ],
+  "width": 4,
+  "receiver_subspaces": 67,
+  "distinct_three_candidate_menus": 455,
+  "subset_rank_checks": 243880,
+  "subset_rank_mismatches": 0,
+  "two_receiver_fixed_menu_decision_checks": 4489,
+  "two_receiver_full_vs_projection_mismatches": 0,
+  "naive_additive_single_bit_false_completion_certificates": 1208,
+  "naive_additive_single_bit_unnecessary_packet_cases": 0,
+  "interpretation": "Projection preserves exact batch ranks within the announced menu. This establishes neither novelty nor superiority over systematic MDS with rank feedback."
+}
