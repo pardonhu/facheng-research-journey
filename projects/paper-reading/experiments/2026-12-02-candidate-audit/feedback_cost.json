@@ -1,0 +1,182 @@
+{
+  "kind": "original synthetic control-byte audit, not measured networking performance",
+  "parameters": {
+    "K": 32,
+    "receivers": 7,
+    "assumed_common_header_bytes": 12,
+    "seed": 20261202,
+    "field_of_projection": "GF(2)",
+    "rank_deficit_bits": 6,
+    "bitmap_bits": 32
+  },
+  "assumptions": [
+    "One frame per report; payload capacity at least 32 bytes; no loss or retransmissions.",
+    "A common 12-byte accounting header is a scenario parameter, not a measured MAC format.",
+    "Batch IDs, addressing, and synchronization costs are equal and included in common header.",
+    "A 32-bit shared-PRNG seed is granted as the best-case changing-menu announcement.",
+    "Systematic MDS has a preagreed sequence of distinct rows over a sufficiently large field.",
+    "The bitmap is exact in the original-only erasure phase; mixed coded states need richer state.",
+    "Receiver loss sets are enumerated; scaling their mean to 7 does not model spatial correlation.",
+    "Rank-sufficiency fractions describe one seeded menu, not an optimized universal code.",
+    "Repair payloads, CPU, waiting, menu adaptation, ACK retries, and RF preamble excluded."
+  ],
+  "results": [
+    {
+      "menu_size": 4,
+      "deficit": 1,
+      "enumerated_original_loss_sets": 32,
+      "projection_payload_byte_histogram": {
+        "2": 32
+      },
+      "mean_projection_bits_before_padding": 12.3125,
+      "mean_projection_bytes": 2.0,
+      "all_menu_rows_sufficient_count": 30,
+      "all_menu_rows_sufficient_fraction": 0.9375,
+      "control_bytes_7_receivers": {
+        "mds_rank_only": 91,
+        "original_loss_bitmap": 112,
+        "projection_static_preshared_menu": 98.0,
+        "projection_32bit_seed_announcement": 114.0,
+        "projection_explicit_binary_menu_announcement": 126.0
+      },
+      "control_frames_7_receivers": {
+        "mds_rank_only": 7,
+        "original_loss_bitmap": 7,
+        "projection_static_preshared_menu": 7,
+        "projection_with_announcement": 8
+      }
+    },
+    {
+      "menu_size": 4,
+      "deficit": 2,
+      "enumerated_original_loss_sets": 496,
+      "projection_payload_byte_histogram": {
+        "2": 496
+      },
+      "mean_projection_bits_before_padding": 13.15725806451613,
+      "mean_projection_bytes": 2.0,
+      "all_menu_rows_sufficient_count": 406,
+      "all_menu_rows_sufficient_fraction": 0.8185483870967742,
+      "control_bytes_7_receivers": {
+        "mds_rank_only": 91,
+        "original_loss_bitmap": 112,
+        "projection_static_preshared_menu": 98.0,
+        "projection_32bit_seed_announcement": 114.0,
+        "projection_explicit_binary_menu_announcement": 126.0
+      },
+      "control_frames_7_receivers": {
+        "mds_rank_only": 7,
+        "original_loss_bitmap": 7,
+        "projection_static_preshared_menu": 7,
+        "projection_with_announcement": 8
+      }
+    },
+    {
+      "menu_size": 4,
+      "deficit": 4,
+      "enumerated_original_loss_sets": 35960,
+      "projection_payload_byte_histogram": {
+        "2": 35960
+      },
+      "mean_projection_bits_before_padding": 11.833982202447164,
+      "mean_projection_bytes": 2.0,
+      "all_menu_rows_sufficient_count": 10914,
+      "all_menu_rows_sufficient_fraction": 0.30350389321468296,
+      "control_bytes_7_receivers": {
+        "mds_rank_only": 91,
+        "original_loss_bitmap": 112,
+        "projection_static_preshared_menu": 98.0,
+        "projection_32bit_seed_announcement": 114.0,
+        "projection_explicit_binary_menu_announcement": 126.0
+      },
+      "control_frames_7_receivers": {
+        "mds_rank_only": 7,
+        "original_loss_bitmap": 7,
+        "projection_static_preshared_menu": 7,
+        "projection_with_announcement": 8
+      }
+    },
+    {
+      "menu_size": 8,
+      "deficit": 1,
+      "enumerated_original_loss_sets": 32,
+      "projection_payload_byte_histogram": {
+        "3": 32
+      },
+      "mean_projection_bits_before_padding": 20.28125,
+      "mean_projection_bytes": 3.0,
+      "all_menu_rows_sufficient_count": 32,
+      "all_menu_rows_sufficient_fraction": 1.0,
+      "control_bytes_7_receivers": {
+        "mds_rank_only": 91,
+        "original_loss_bitmap": 112,
+        "projection_static_preshared_menu": 105.0,
+        "projection_32bit_seed_announcement": 121.0,
+        "projection_explicit_binary_menu_announcement": 149.0
+      },
+      "control_frames_7_receivers": {
+        "mds_rank_only": 7,
+        "original_loss_bitmap": 7,
+        "projection_static_preshared_menu": 7,
+        "projection_with_announcement": 8
+      }
+    },
+    {
+      "menu_size": 8,
+      "deficit": 2,
+      "enumerated_original_loss_sets": 496,
+      "projection_payload_byte_histogram": {
+        "3": 164,
+        "4": 332
+      },
+      "mean_projection_bits_before_padding": 24.826612903225808,
+      "mean_projection_bytes": 3.6693548387096775,
+      "all_menu_rows_sufficient_count": 494,
+      "all_menu_rows_sufficient_fraction": 0.9959677419354839,
+      "control_bytes_7_receivers": {
+        "mds_rank_only": 91,
+        "original_loss_bitmap": 112,
+        "projection_static_preshared_menu": 109.68548387096774,
+        "projection_32bit_seed_announcement": 125.68548387096774,
+        "projection_explicit_binary_menu_announcement": 153.68548387096774
+      },
+      "control_frames_7_receivers": {
+        "mds_rank_only": 7,
+        "original_loss_bitmap": 7,
+        "projection_static_preshared_menu": 7,
+        "projection_with_announcement": 8
+      }
+    },
+    {
+      "menu_size": 8,
+      "deficit": 4,
+      "enumerated_original_loss_sets": 35960,
+      "projection_payload_byte_histogram": {
+        "3": 1064,
+        "4": 34896
+      },
+      "mean_projection_bits_before_padding": 28.43512235817575,
+      "mean_projection_bytes": 3.9704115684093435,
+      "all_menu_rows_sufficient_count": 34510,
+      "all_menu_rows_sufficient_fraction": 0.9596774193548387,
+      "control_bytes_7_receivers": {
+        "mds_rank_only": 91,
+        "original_loss_bitmap": 112,
+        "projection_static_preshared_menu": 111.7928809788654,
+        "projection_32bit_seed_announcement": 127.7928809788654,
+        "projection_explicit_binary_menu_announcement": 155.7928809788654
+      },
+      "control_frames_7_receivers": {
+        "mds_rank_only": 7,
+        "original_loss_bitmap": 7,
+        "projection_static_preshared_menu": 7,
+        "projection_with_announcement": 8
+      }
+    }
+  ],
+  "decision": {
+    "reject": "I19 as an independent claim of lower feedback cost than systematic MDS rank-only feedback.",
+    "retain_as_component": "Exact projected state for selecting within a restricted non-MDS menu.",
+    "unresolved": "Whether sparse computation savings exceed extra control, fallback, and repair costs."
+  }
+}

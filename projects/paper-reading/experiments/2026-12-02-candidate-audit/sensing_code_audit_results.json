@@ -1,0 +1,739 @@
+{
+  "purpose": "I20 same-hardware code enumeration and unresolved-path ambiguity audit",
+  "assumptions": {
+    "observations": 4,
+    "phase_alphabet_radians": "0, pi/2, pi, 3*pi/2",
+    "count_hypotheses": [
+      0,
+      1,
+      2
+    ],
+    "doppler_interval_cycles_per_observation": [
+      -0.5,
+      0.5
+    ],
+    "single_path_complex_amplitude": "unknown, constant within burst",
+    "transmit_energy_per_code": 4,
+    "simulation_noise": "none; exact structural checks",
+    "mixture_path_count": "unknown; compare one path versus two unresolved paths"
+  },
+  "enumeration": {
+    "canonical_sequences_with_q0_zero": 64,
+    "single_path_count_identifiable": 48,
+    "all_four_states_once_sequences": 24,
+    "all_four_states_once_identifiable": 16,
+    "generic_first_feasible_code_indices": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "generic_first_feasible_permutation_indices": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "proposed_code_indices": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "generic_permutation_search_returns_proposed": true,
+    "each_sequence": [
+      {
+        "q": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "aliased_count_differences": [
+          1,
+          2
+        ]
+      },
+      {
+        "q": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "aliased_count_differences": []
+      },
+      {
+        "q": [
+          0,
+          0,
+          0,
+          2
+        ],
+        "aliased_count_differences": [
+          2
+        ]
+      },
+      {
+        "q": [
+          0,
+          0,
+          0,
+          3
+        ],
+        "aliased_count_differences": []
+      },
+      {
+        "q": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "aliased_count_differences": []
+      },
+      {
+        "q": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "aliased_count_differences": []
+      },
+      {
+        "q": [
+          0,
+          0,
+          1,
+          2
+        ],
+        "aliased_count_differences": []
+      },
+      {
+        "q": [
+          0,
+          0,
+          1,
+          3
+        ],
+        "aliased_count_differences": []
+      },
+      {
+        "q": [
+          0,
+          0,
+          2,
+          0
+        ],
+        "aliased_count_differences": [
+          2
+        ]
+      },
+      {
+        "q": [
+          0,
+          0,
+          2,
+          1
+        ],
+        "aliased_count_differences": []
+      },
+      {
+        "q": [
+          0,
+          0,
+          2,
+          2
+        ],
+        "aliased_count_differences": [
+          2
+        ]
+      },
+      {
+        "q": [
+          0,
+          0,
+          2,
+          3
+        ],
+        "aliased_count_differences": []
+      },
+      {
+        "q": [
+          0,
+          0,
+          3,
+          0
+        ],
+        "aliased_count_differences": []
+      },
+      {
+        "q": [
+          0,
+          0,
+          3,
+          1
+        ],
+        "aliased_count_differences": []
+      },
+      {
+        "q": [
+          0,
+          0,
+          3,
+          2
+        ],
+        "aliased_count_differences": []
+      },
+      {
+        "q": [
+          0,
+          0,
+          3,
+          3
+        ],
+        "aliased_count_differences": []
+      },
+      {
+        "q": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "aliased_count_differences": []
+      },
+      {
+        "q": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "aliased_count_differences": [
+          2
+        ]
+      },
+      {
+        "q": [
+          0,
+          1,
+          0,
+          2
+        ],
+        "aliased_count_differences": []
+      },
+      {
+        "q": [
+          0,
+          1,
+          0,
+          3
+        ],
+        "aliased_count_differences": [
+          2
+        ]
+      },
+      {
+        "q": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "aliased_count_differences": []
+      },
+      {
+        "q": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "aliased_count_differences": []
+      },
+      {
+        "q": [
+          0,
+          1,
+          1,
+          2
+        ],
+        "aliased_count_differences": []
+      },
+      {
+        "q": [
+          0,
+          1,
+          1,
+          3
+        ],
+        "aliased_count_differences": []
+      },
+      {
+        "q": [
+          0,
+          1,
+          2,
+          0
+        ],
+        "aliased_count_differences": []
+      },
+      {
+        "q": [
+          0,
+          1,
+          2,
+          1
+        ],
+        "aliased_count_differences": [
+          2
+        ]
+      },
+      {
+        "q": [
+          0,
+          1,
+          2,
+          2
+        ],
+        "aliased_count_differences": []
+      },
+      {
+        "q": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "aliased_count_differences": [
+          1,
+          2
+        ]
+      },
+      {
+        "q": [
+          0,
+          1,
+          3,
+          0
+        ],
+        "aliased_count_differences": []
+      },
+      {
+        "q": [
+          0,
+          1,
+          3,
+          1
+        ],
+        "aliased_count_differences": []
+      },
+      {
+        "q": [
+          0,
+          1,
+          3,
+          2
+        ],
+        "aliased_count_differences": []
+      },
+      {
+        "q": [
+          0,
+          1,
+          3,
+          3
+        ],
+        "aliased_count_differences": []
+      },
+      {
+        "q": [
+          0,
+          2,
+          0,
+          0
+        ],
+        "aliased_count_differences": [
+          2
+        ]
+      },
+      {
+        "q": [
+          0,
+          2,
+          0,
+          1
+        ],
+        "aliased_count_differences": []
+      },
+      {
+        "q": [
+          0,
+          2,
+          0,
+          2
+        ],
+        "aliased_count_differences": [
+          1,
+          2
+        ]
+      },
+      {
+        "q": [
+          0,
+          2,
+          0,
+          3
+        ],
+        "aliased_count_differences": []
+      },
+      {
+        "q": [
+          0,
+          2,
+          1,
+          0
+        ],
+        "aliased_count_differences": []
+      },
+      {
+        "q": [
+          0,
+          2,
+          1,
+          1
+        ],
+        "aliased_count_differences": []
+      },
+      {
+        "q": [
+          0,
+          2,
+          1,
+          2
+        ],
+        "aliased_count_differences": []
+      },
+      {
+        "q": [
+          0,
+          2,
+          1,
+          3
+        ],
+        "aliased_count_differences": []
+      },
+      {
+        "q": [
+          0,
+          2,
+          2,
+          0
+        ],
+        "aliased_count_differences": [
+          2
+        ]
+      },
+      {
+        "q": [
+          0,
+          2,
+          2,
+          1
+        ],
+        "aliased_count_differences": []
+      },
+      {
+        "q": [
+          0,
+          2,
+          2,
+          2
+        ],
+        "aliased_count_differences": [
+          2
+        ]
+      },
+      {
+        "q": [
+          0,
+          2,
+          2,
+          3
+        ],
+        "aliased_count_differences": []
+      },
+      {
+        "q": [
+          0,
+          2,
+          3,
+          0
+        ],
+        "aliased_count_differences": []
+      },
+      {
+        "q": [
+          0,
+          2,
+          3,
+          1
+        ],
+        "aliased_count_differences": []
+      },
+      {
+        "q": [
+          0,
+          2,
+          3,
+          2
+        ],
+        "aliased_count_differences": []
+      },
+      {
+        "q": [
+          0,
+          2,
+          3,
+          3
+        ],
+        "aliased_count_differences": []
+      },
+      {
+        "q": [
+          0,
+          3,
+          0,
+          0
+        ],
+        "aliased_count_differences": []
+      },
+      {
+        "q": [
+          0,
+          3,
+          0,
+          1
+        ],
+        "aliased_count_differences": [
+          2
+        ]
+      },
+      {
+        "q": [
+          0,
+          3,
+          0,
+          2
+        ],
+        "aliased_count_differences": []
+      },
+      {
+        "q": [
+          0,
+          3,
+          0,
+          3
+        ],
+        "aliased_count_differences": [
+          2
+        ]
+      },
+      {
+        "q": [
+          0,
+          3,
+          1,
+          0
+        ],
+        "aliased_count_differences": []
+      },
+      {
+        "q": [
+          0,
+          3,
+          1,
+          1
+        ],
+        "aliased_count_differences": []
+      },
+      {
+        "q": [
+          0,
+          3,
+          1,
+          2
+        ],
+        "aliased_count_differences": []
+      },
+      {
+        "q": [
+          0,
+          3,
+          1,
+          3
+        ],
+        "aliased_count_differences": []
+      },
+      {
+        "q": [
+          0,
+          3,
+          2,
+          0
+        ],
+        "aliased_count_differences": []
+      },
+      {
+        "q": [
+          0,
+          3,
+          2,
+          1
+        ],
+        "aliased_count_differences": [
+          1,
+          2
+        ]
+      },
+      {
+        "q": [
+          0,
+          3,
+          2,
+          2
+        ],
+        "aliased_count_differences": []
+      },
+      {
+        "q": [
+          0,
+          3,
+          2,
+          3
+        ],
+        "aliased_count_differences": [
+          2
+        ]
+      },
+      {
+        "q": [
+          0,
+          3,
+          3,
+          0
+        ],
+        "aliased_count_differences": []
+      },
+      {
+        "q": [
+          0,
+          3,
+          3,
+          1
+        ],
+        "aliased_count_differences": []
+      },
+      {
+        "q": [
+          0,
+          3,
+          3,
+          2
+        ],
+        "aliased_count_differences": []
+      },
+      {
+        "q": [
+          0,
+          3,
+          3,
+          3
+        ],
+        "aliased_count_differences": []
+      }
+    ]
+  },
+  "linear_sweep_alias": {
+    "max_absolute_residual": 7.301351988545592e-16
+  },
+  "unresolved_mixture_counterexample": {
+    "one_path": {
+      "count": 2,
+      "doppler": 0.0,
+      "amplitude": [
+        1.0,
+        0.0
+      ]
+    },
+    "two_paths": [
+      {
+        "count": 0,
+        "doppler": 0.25,
+        "amplitude": [
+          0.5,
+          0.5
+        ]
+      },
+      {
+        "count": 0,
+        "doppler": -0.25,
+        "amplitude": [
+          0.5,
+          -0.5
+        ]
+      }
+    ],
+    "single_path_observations": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        -1.0,
+        1.2246467991473532e-16
+      ],
+      [
+        -1.0,
+        3.6739403974420594e-16
+      ],
+      [
+        1.0,
+        -2.4492935982947064e-16
+      ]
+    ],
+    "two_path_observations": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        -0.9999999999999999,
+        0.0
+      ],
+      [
+        -1.0000000000000002,
+        0.0
+      ],
+      [
+        0.9999999999999998,
+        0.0
+      ]
+    ],
+    "max_absolute_residual": 4.2928101171130363e-16,
+    "observation_energy_one_path": 4.0,
+    "observation_energy_two_paths": 3.9999999999999996,
+    "sum_squared_path_amplitudes_one_path": 1.0,
+    "sum_squared_path_amplitudes_two_paths": 1.0000000000000002,
+    "three_atom_matrix_rank": 2,
+    "singular_values": [
+      2.82842712474619,
+      2.0,
+      2.8425949549284494e-16
+    ],
+    "interpretation": "Four samples cannot distinguish these hypotheses when path count and Dopplers are unknown. Identical additive noise preserves identical likelihoods."
+  },
+  "decision": "Reject reordered four-phase code as a standalone new method. A generic same-alphabet enumeration recovers it; resolved-single-path success does not establish mixed-path identification."
+}
