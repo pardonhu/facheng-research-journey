@@ -1,0 +1,11 @@
+{
+  "scope": "synthetic exact-affine state repair; no hardware timing",
+  "sequences": 16,
+  "length": 16,
+  "single_late_sample_checks": 256,
+  "mismatches_against_full_recompute": 0,
+  "tree_compositions_per_replacement": 4,
+  "preprocessing_excluded_from_update_count": true,
+  "direct_correction_requires_fixed_known_a_and_cached_suffix_product": true,
+  "claim": "Associative repair and the fixed-linear shortcut already cover this construction."
+}

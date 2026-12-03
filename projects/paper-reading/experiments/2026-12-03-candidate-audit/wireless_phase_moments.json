@@ -1,0 +1,60 @@
+{
+  "data": "entirely synthetic; specified phase moments, not estimated from packets",
+  "interpretation": "known-moment linear combining audit; no novel mechanism",
+  "rows": [
+    {
+      "mean_phase_phasor_second_copy": 0.0,
+      "raw_snr_each_copy_linear": 1.0,
+      "single_copy_effective_snr_db": 0.0,
+      "equal_weight_effective_snr_db": -4.771212547196624,
+      "moment_weight": 0.0,
+      "grid_best_weight": 0.0,
+      "moment_weight_effective_snr_db": 0.0,
+      "grid_gap_linear": 0.0
+    },
+    {
+      "mean_phase_phasor_second_copy": 0.2,
+      "raw_snr_each_copy_linear": 1.0,
+      "single_copy_effective_snr_db": 0.0,
+      "equal_weight_effective_snr_db": -3.1292921896368897,
+      "moment_weight": 0.10204081632653061,
+      "grid_best_weight": 0.102,
+      "moment_weight_effective_snr_db": 0.08773924307505152,
+      "grid_gap_linear": 3.200051112983715e-09
+    },
+    {
+      "mean_phase_phasor_second_copy": 0.5,
+      "raw_snr_each_copy_linear": 1.0,
+      "single_copy_effective_snr_db": 0.0,
+      "equal_weight_effective_snr_db": -0.8715017571890015,
+      "moment_weight": 0.2857142857142857,
+      "grid_best_weight": 0.2857,
+      "moment_weight_effective_snr_db": 0.5799194697768674,
+      "grid_gap_linear": 3.125040226592546e-10
+    },
+    {
+      "mean_phase_phasor_second_copy": 0.9,
+      "raw_snr_each_copy_linear": 1.0,
+      "single_copy_effective_snr_db": 0.0,
+      "equal_weight_effective_snr_db": 2.1706308706553963,
+      "moment_weight": 0.7563025210084034,
+      "grid_best_weight": 0.7563,
+      "moment_weight_effective_snr_db": 2.2548303427145058,
+      "grid_gap_linear": 4.5004000526205346e-12
+    },
+    {
+      "mean_phase_phasor_second_copy": 1.0,
+      "raw_snr_each_copy_linear": 1.0,
+      "single_copy_effective_snr_db": 0.0,
+      "equal_weight_effective_snr_db": 3.010299956639812,
+      "moment_weight": 1.0,
+      "grid_best_weight": 1.0,
+      "moment_weight_effective_snr_db": 3.010299956639812,
+      "grid_gap_linear": 0.0
+    }
+  ],
+  "paper_arithmetic_check": {
+    "figure_13b_b2lora_over_lora": 3.070063694267516,
+    "figure_13b_b2lora_orbit_optimized_over_lora": 2.6401273885350314
+  }
+}

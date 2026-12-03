@@ -1,0 +1,64 @@
+[
+  {
+    "name": "all_A_edges_collide_but_jointly_recoverable",
+    "window_ms": 100,
+    "period_us": 80,
+    "sample_interval_us": 2,
+    "widths_us": [
+      16,
+      24,
+      32
+    ],
+    "phases_us": [
+      0,
+      0,
+      16
+    ],
+    "unique_identities": true,
+    "clean_edges_per_tag": [
+      0,
+      1250,
+      1250
+    ],
+    "total_edges_per_tag": [
+      2500,
+      2500,
+      2500
+    ],
+    "joint_design_rank": 3,
+    "joint_relative_channel_error": 2.119761305965203e-15,
+    "smallest_to_largest_singular_ratio": 0.25360924576142696,
+    "relative_observation_change_under_null_candidate": 0.2577337804221266
+  },
+  {
+    "name": "unique_identities_but_rank_deficient",
+    "window_ms": 100,
+    "period_us": 80,
+    "sample_interval_us": 2,
+    "widths_us": [
+      16,
+      6,
+      10
+    ],
+    "phases_us": [
+      0,
+      0,
+      6
+    ],
+    "unique_identities": true,
+    "clean_edges_per_tag": [
+      0,
+      0,
+      0
+    ],
+    "total_edges_per_tag": [
+      2500,
+      2500,
+      2500
+    ],
+    "joint_design_rank": 2,
+    "joint_relative_channel_error": 0.27775351665036124,
+    "smallest_to_largest_singular_ratio": 3.723415339845705e-15,
+    "relative_observation_change_under_null_candidate": 1.2310507129596566e-17
+  }
+]
