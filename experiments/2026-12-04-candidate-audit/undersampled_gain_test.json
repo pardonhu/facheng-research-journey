@@ -1,0 +1,124 @@
+{
+  "setup": {
+    "N": 128,
+    "input_max_fourier_bin": 48,
+    "input_real_dof": 97,
+    "true_c": 0.15,
+    "gain_seed": 20261204,
+    "samples_each_gain": 64,
+    "sample_noise": "none",
+    "model": "discrete instantaneous gain + memoryless real cubic; no analog front-end or switching dynamics"
+  },
+  "fixed_gain_spectral_objective": {
+    "best_grid_c": 0.15,
+    "outband_mean_square_at_c0": 1.3822604304575425e-31,
+    "outband_mean_square_at_true_c": 9.355871435762505e-32,
+    "grid_candidates_below_1e-20": [
+      0.0,
+      0.15
+    ],
+    "relative_x_error_at_c0": 0.09911095181275763,
+    "relative_x_error_at_best": 0.0,
+    "c0_bin15_amplitude": 0.20840000000000003,
+    "true_c_bin15_amplitude": 0.2,
+    "max_inverse_residual": 1.1102230246251565e-16
+  },
+  "modulated_gain_spectral_objective": {
+    "best_grid_c": 0.15,
+    "outband_mean_square_at_c0": 0.0001967987161300612,
+    "outband_mean_square_at_true_c": 9.355871435762505e-32,
+    "grid_candidates_below_1e-20": [
+      0.15
+    ],
+    "relative_x_error_at_c0": 0.0726335442286296,
+    "relative_x_error_at_best": 0.0,
+    "c0_bin15_amplitude": 0.20782551990862594,
+    "true_c_bin15_amplitude": 0.2,
+    "max_inverse_residual": 1.1102230246251565e-16
+  },
+  "fixed_gain_joint_ls": [
+    {
+      "initial_c": 0,
+      "estimated_c": 0.0,
+      "relative_x_error": 0.09911095181275727,
+      "max_observation_residual": 8.770761894538737e-15,
+      "iterations": 0,
+      "jacobian_rank": 98,
+      "jacobian_smallest_singular_value": 0.012888934653133035
+    },
+    {
+      "initial_c": 0.15,
+      "estimated_c": 0.15,
+      "relative_x_error": 4.099528514343001e-15,
+      "max_observation_residual": 1.021405182655144e-14,
+      "iterations": 0,
+      "jacobian_rank": 98,
+      "jacobian_smallest_singular_value": 0.01362987885855661
+    },
+    {
+      "initial_c": 0.4,
+      "estimated_c": 0.14999999999997946,
+      "relative_x_error": 1.0389285451759964e-14,
+      "max_observation_residual": 5.551115123125783e-16,
+      "iterations": 27,
+      "jacobian_rank": 98,
+      "jacobian_smallest_singular_value": 0.013629878858555848
+    }
+  ],
+  "modulated_gain_joint_ls": [
+    {
+      "initial_c": 0,
+      "estimated_c": 0.15000000000000024,
+      "relative_x_error": 2.2631678717337676e-16,
+      "max_observation_residual": 4.440892098500626e-16,
+      "iterations": 5,
+      "jacobian_rank": 98,
+      "jacobian_smallest_singular_value": 0.48833411898332485
+    },
+    {
+      "initial_c": 0.05,
+      "estimated_c": 0.1500000000000001,
+      "relative_x_error": 1.549173640722212e-16,
+      "max_observation_residual": 3.3306690738754696e-16,
+      "iterations": 4,
+      "jacobian_rank": 98,
+      "jacobian_smallest_singular_value": 0.488334118983325
+    },
+    {
+      "initial_c": 0.25,
+      "estimated_c": 0.1499999999999998,
+      "relative_x_error": 1.2932323158354628e-16,
+      "max_observation_residual": 3.3306690738754696e-16,
+      "iterations": 4,
+      "jacobian_rank": 98,
+      "jacobian_smallest_singular_value": 0.488334118983325
+    },
+    {
+      "initial_c": 0.4,
+      "estimated_c": 0.14999999999999988,
+      "relative_x_error": 1.5425109283911512e-16,
+      "max_observation_residual": 2.220446049250313e-16,
+      "iterations": 5,
+      "jacobian_rank": 98,
+      "jacobian_smallest_singular_value": 0.48833411898332607
+    }
+  ],
+  "independent_interpolation": {
+    "submatrix_rank": [
+      64,
+      64
+    ],
+    "relative_x_error_min_norm_interpolation": 0.8137961737042685
+  },
+  "sparse_substream_omp_then_elimination": {
+    "selected_terms_each_gain": [
+      5,
+      5
+    ],
+    "substream_fit_norms": [
+      1.4237419943471379e-15,
+      5.1280500770928694e-15
+    ],
+    "relative_x_error": 8.221796760400339e-16
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "frequencies_hz": [
+    40.0,
+    60.0
+  ],
+  "time_unit": "seconds",
+  "rank_absolute_tolerance": 1e-10,
+  "model": "one real sinusoid, unknown amplitude and phase, known times, no noise",
+  "scope": "identifiability example only; no loss, clock, or protocol simulation",
+  "periodic": {
+    "samples": [
+      0.0,
+      0.02,
+      0.04,
+      0.06,
+      0.08,
+      0.1
+    ],
+    "sample_count": 6,
+    "last_sample_time": 0.1,
+    "rank": 2,
+    "singular_values": [
+      2.645751311064591,
+      2.236067977499789,
+      2.4995170038524304e-15,
+      9.394563653179655e-16
+    ]
+  },
+  "witness": {
+    "samples": [
+      0.0,
+      0.0125,
+      0.0175,
+      0.06,
+      0.08,
+      0.1
+    ],
+    "sample_count": 6,
+    "last_sample_time": 0.1,
+    "rank": 4,
+    "singular_values": [
+      2.6010644643998346,
+      1.8192328595529947,
+      1.37629764650564,
+      0.17510066528164078
+    ]
+  },
+  "periodic_alias_identity_max_absolute_error": 3.9968028886505635e-15
+}
