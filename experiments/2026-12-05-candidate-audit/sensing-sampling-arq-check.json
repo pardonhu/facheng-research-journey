@@ -1,0 +1,482 @@
+{
+  "status": "reject current feedback-sampling construction in this finite model",
+  "model": {
+    "nodes": 2,
+    "samples_per_node": 6,
+    "frequencies_hz": [
+      40,
+      60
+    ],
+    "deadline_ms": 100,
+    "slot_ms": 8,
+    "slots": 12,
+    "one_global_quiet_slot_samples_both_nodes": true,
+    "radio_slot_includes_data_ack_guard": true,
+    "ack_errors": false,
+    "retained_sample_records_per_node": 6,
+    "packet_capacity_sample_records": 6,
+    "radio_sample_overlap": false,
+    "noise_clock_error_and_adc_hardware": "not modeled or measured",
+    "objective": "deliver both complete six-sample blocks by deadline; rank 4 at each node"
+  },
+  "cases": [
+    {
+      "global_erasure_budget": 1,
+      "protected_quiet_slot_duration_ms": 48,
+      "total_nonradio_duration_within_96ms_ms": 72,
+      "radio_attempt_limit": 3,
+      "radio_duration_limit_ms": 24,
+      "fixed_sampling": {
+        "fixed_schedules_enumerated": 84,
+        "sample_slots_zero_based": [
+          0,
+          2,
+          3,
+          5,
+          6,
+          8
+        ],
+        "sample_times_ms": [
+          4.0,
+          20.0,
+          28.0,
+          44.0,
+          52.0,
+          68.0
+        ],
+        "singular_values": [
+          2.345623910334303,
+          2.186725318031807,
+          1.0602751139194202,
+          0.7694787440533153
+        ],
+        "rank": 4,
+        "minimum_singular_value": 0.7694787440533153
+      },
+      "potential_loss_masks_enumerated": 4,
+      "fixed_sampling_selective_arq_successes": 4,
+      "best_open_loop_source_local_fec_successes": 3,
+      "best_open_loop_source_sequence": [
+        0,
+        0,
+        1
+      ],
+      "open_loop_sequences_enumerated": 8,
+      "causal_radio_dp_minimum_attempts": 3,
+      "universal_attempt_lower_bound": 3,
+      "joint_policy_upper_bound_on_success_fraction": 1,
+      "branches": [
+        {
+          "potential_loss_mask": [
+            0,
+            0,
+            0
+          ],
+          "success": true,
+          "actual_attempts": 2,
+          "trace": [
+            {
+              "node": 0,
+              "erased": false
+            },
+            {
+              "node": 1,
+              "erased": false
+            }
+          ],
+          "completion_ms": 88
+        },
+        {
+          "potential_loss_mask": [
+            0,
+            0,
+            1
+          ],
+          "success": true,
+          "actual_attempts": 2,
+          "trace": [
+            {
+              "node": 0,
+              "erased": false
+            },
+            {
+              "node": 1,
+              "erased": false
+            }
+          ],
+          "completion_ms": 88
+        },
+        {
+          "potential_loss_mask": [
+            0,
+            1,
+            0
+          ],
+          "success": true,
+          "actual_attempts": 3,
+          "trace": [
+            {
+              "node": 0,
+              "erased": false
+            },
+            {
+              "node": 1,
+              "erased": true
+            },
+            {
+              "node": 1,
+              "erased": false
+            }
+          ],
+          "completion_ms": 96
+        },
+        {
+          "potential_loss_mask": [
+            1,
+            0,
+            0
+          ],
+          "success": true,
+          "actual_attempts": 3,
+          "trace": [
+            {
+              "node": 0,
+              "erased": true
+            },
+            {
+              "node": 0,
+              "erased": false
+            },
+            {
+              "node": 1,
+              "erased": false
+            }
+          ],
+          "completion_ms": 96
+        }
+      ]
+    },
+    {
+      "global_erasure_budget": 2,
+      "protected_quiet_slot_duration_ms": 48,
+      "total_nonradio_duration_within_96ms_ms": 64,
+      "radio_attempt_limit": 4,
+      "radio_duration_limit_ms": 32,
+      "fixed_sampling": {
+        "fixed_schedules_enumerated": 28,
+        "sample_slots_zero_based": [
+          0,
+          1,
+          2,
+          4,
+          6,
+          7
+        ],
+        "sample_times_ms": [
+          4.0,
+          12.0,
+          20.0,
+          36.0,
+          52.0,
+          60.0
+        ],
+        "singular_values": [
+          2.6585130231459635,
+          1.5927436442252607,
+          1.3540523802443893,
+          0.7496788252964405
+        ],
+        "rank": 4,
+        "minimum_singular_value": 0.7496788252964405
+      },
+      "potential_loss_masks_enumerated": 11,
+      "fixed_sampling_selective_arq_successes": 11,
+      "best_open_loop_source_local_fec_successes": 9,
+      "best_open_loop_source_sequence": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "open_loop_sequences_enumerated": 16,
+      "causal_radio_dp_minimum_attempts": 4,
+      "universal_attempt_lower_bound": 4,
+      "joint_policy_upper_bound_on_success_fraction": 1,
+      "branches": [
+        {
+          "potential_loss_mask": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "success": true,
+          "actual_attempts": 2,
+          "trace": [
+            {
+              "node": 0,
+              "erased": false
+            },
+            {
+              "node": 1,
+              "erased": false
+            }
+          ],
+          "completion_ms": 80
+        },
+        {
+          "potential_loss_mask": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "success": true,
+          "actual_attempts": 2,
+          "trace": [
+            {
+              "node": 0,
+              "erased": false
+            },
+            {
+              "node": 1,
+              "erased": false
+            }
+          ],
+          "completion_ms": 80
+        },
+        {
+          "potential_loss_mask": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "success": true,
+          "actual_attempts": 2,
+          "trace": [
+            {
+              "node": 0,
+              "erased": false
+            },
+            {
+              "node": 1,
+              "erased": false
+            }
+          ],
+          "completion_ms": 80
+        },
+        {
+          "potential_loss_mask": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "success": true,
+          "actual_attempts": 2,
+          "trace": [
+            {
+              "node": 0,
+              "erased": false
+            },
+            {
+              "node": 1,
+              "erased": false
+            }
+          ],
+          "completion_ms": 80
+        },
+        {
+          "potential_loss_mask": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "success": true,
+          "actual_attempts": 3,
+          "trace": [
+            {
+              "node": 0,
+              "erased": false
+            },
+            {
+              "node": 1,
+              "erased": true
+            },
+            {
+              "node": 1,
+              "erased": false
+            }
+          ],
+          "completion_ms": 88
+        },
+        {
+          "potential_loss_mask": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "success": true,
+          "actual_attempts": 3,
+          "trace": [
+            {
+              "node": 0,
+              "erased": false
+            },
+            {
+              "node": 1,
+              "erased": true
+            },
+            {
+              "node": 1,
+              "erased": false
+            }
+          ],
+          "completion_ms": 88
+        },
+        {
+          "potential_loss_mask": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "success": true,
+          "actual_attempts": 4,
+          "trace": [
+            {
+              "node": 0,
+              "erased": false
+            },
+            {
+              "node": 1,
+              "erased": true
+            },
+            {
+              "node": 1,
+              "erased": true
+            },
+            {
+              "node": 1,
+              "erased": false
+            }
+          ],
+          "completion_ms": 96
+        },
+        {
+          "potential_loss_mask": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "success": true,
+          "actual_attempts": 3,
+          "trace": [
+            {
+              "node": 0,
+              "erased": true
+            },
+            {
+              "node": 0,
+              "erased": false
+            },
+            {
+              "node": 1,
+              "erased": false
+            }
+          ],
+          "completion_ms": 88
+        },
+        {
+          "potential_loss_mask": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "success": true,
+          "actual_attempts": 3,
+          "trace": [
+            {
+              "node": 0,
+              "erased": true
+            },
+            {
+              "node": 0,
+              "erased": false
+            },
+            {
+              "node": 1,
+              "erased": false
+            }
+          ],
+          "completion_ms": 88
+        },
+        {
+          "potential_loss_mask": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "success": true,
+          "actual_attempts": 4,
+          "trace": [
+            {
+              "node": 0,
+              "erased": true
+            },
+            {
+              "node": 0,
+              "erased": false
+            },
+            {
+              "node": 1,
+              "erased": true
+            },
+            {
+              "node": 1,
+              "erased": false
+            }
+          ],
+          "completion_ms": 96
+        },
+        {
+          "potential_loss_mask": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "success": true,
+          "actual_attempts": 4,
+          "trace": [
+            {
+              "node": 0,
+              "erased": true
+            },
+            {
+              "node": 0,
+              "erased": true
+            },
+            {
+              "node": 0,
+              "erased": false
+            },
+            {
+              "node": 1,
+              "erased": false
+            }
+          ],
+          "completion_ms": 96
+        }
+      ]
+    }
+  ],
+  "proof": "Each independent node must contribute a received packet; an adversary can erase e attempts. Thus any policy needs >=2+e attempts in the worst case. Fixed identifiable samples plus selective ARQ attain this bound while delivering every block.",
+  "scope": "Fixed sampling optimized only within the sample-first grid family. Complete-delivery feasibility and worst-case attempt count match universal bounds. Conditioning and average latency are not globally optimized."
+}

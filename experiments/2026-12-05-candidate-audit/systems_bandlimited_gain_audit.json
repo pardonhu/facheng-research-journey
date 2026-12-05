@@ -1,0 +1,259 @@
+{
+  "model": {
+    "duration_s": 1,
+    "adc_rate_hz": 128,
+    "analog_lowpass_hz": 48,
+    "high_rate_hz": [
+      4096,
+      8192
+    ],
+    "input_tones_hz": [
+      5,
+      15
+    ],
+    "input_declared_bandwidth_hz": 48,
+    "true_cubic": 0.15,
+    "noise": "none; ambiguity already exists without noise",
+    "gain_response": "smooth sinusoid, with optional first-order 32Hz control response",
+    "assumption": "periodic steady state; ideal low-pass; memoryless cubic"
+  },
+  "fast_gain_32x": [
+    {
+      "gain_frequency_hz": 8,
+      "gain_control_3db_hz": null,
+      "gain_amplitude": 0.25,
+      "relative_difference_before_filter": 0.02369690590837368,
+      "relative_difference_at_adc": 0.02369606721443476,
+      "distinct_input_relative_difference": 0.0650415621271222
+    },
+    {
+      "gain_frequency_hz": 16,
+      "gain_control_3db_hz": null,
+      "gain_amplitude": 0.25,
+      "relative_difference_before_filter": 0.02369224409035281,
+      "relative_difference_at_adc": 0.02366733264563177,
+      "distinct_input_relative_difference": 0.0650415621271222
+    },
+    {
+      "gain_frequency_hz": 32,
+      "gain_control_3db_hz": null,
+      "gain_amplitude": 0.25,
+      "relative_difference_before_filter": 0.023692255164644023,
+      "relative_difference_at_adc": 0.022742715362530433,
+      "distinct_input_relative_difference": 0.0650415621271222
+    },
+    {
+      "gain_frequency_hz": 64,
+      "gain_control_3db_hz": null,
+      "gain_amplitude": 0.25,
+      "relative_difference_before_filter": 0.023692255164644023,
+      "relative_difference_at_adc": 0.003073990732168311,
+      "distinct_input_relative_difference": 0.0650415621271222
+    },
+    {
+      "gain_frequency_hz": 96,
+      "gain_control_3db_hz": null,
+      "gain_amplitude": 0.25,
+      "relative_difference_before_filter": 0.02369225516464403,
+      "relative_difference_at_adc": 1.3328140479426141e-16,
+      "distinct_input_relative_difference": 0.0650415621271222
+    },
+    {
+      "gain_frequency_hz": 128,
+      "gain_control_3db_hz": null,
+      "gain_amplitude": 0.25,
+      "relative_difference_before_filter": 0.023692255164644006,
+      "relative_difference_at_adc": 1.0983618919593047e-16,
+      "distinct_input_relative_difference": 0.0650415621271222
+    },
+    {
+      "gain_frequency_hz": 256,
+      "gain_control_3db_hz": null,
+      "gain_amplitude": 0.25,
+      "relative_difference_before_filter": 0.02369225516464402,
+      "relative_difference_at_adc": 1.7139728239494843e-16,
+      "distinct_input_relative_difference": 0.0650415621271222
+    },
+    {
+      "gain_frequency_hz": 8,
+      "gain_control_3db_hz": 32.0,
+      "gain_amplitude": 0.24253562503633297,
+      "relative_difference_before_filter": 0.023051927561872628,
+      "relative_difference_at_adc": 0.023051159319787972,
+      "distinct_input_relative_difference": 0.06449499437815479
+    },
+    {
+      "gain_frequency_hz": 16,
+      "gain_control_3db_hz": 32.0,
+      "gain_amplitude": 0.223606797749979,
+      "relative_difference_before_filter": 0.021398871028354523,
+      "relative_difference_at_adc": 0.021378940680127342,
+      "distinct_input_relative_difference": 0.06318323178063298
+    },
+    {
+      "gain_frequency_hz": 32,
+      "gain_control_3db_hz": 32.0,
+      "gain_amplitude": 0.1767766952966369,
+      "relative_difference_before_filter": 0.017172530518836382,
+      "relative_difference_at_adc": 0.016760768839583027,
+      "distinct_input_relative_difference": 0.060395736260899176
+    },
+    {
+      "gain_frequency_hz": 64,
+      "gain_control_3db_hz": 32.0,
+      "gain_amplitude": 0.1118033988749895,
+      "relative_difference_before_filter": 0.011029204900854189,
+      "relative_difference_at_adc": 0.0014323647497303702,
+      "distinct_input_relative_difference": 0.057608240741165384
+    },
+    {
+      "gain_frequency_hz": 96,
+      "gain_control_3db_hz": 32.0,
+      "gain_amplitude": 0.07905694150420949,
+      "relative_difference_before_filter": 0.007839631745915787,
+      "relative_difference_at_adc": 1.4422327988709732e-16,
+      "distinct_input_relative_difference": 0.05667907556792078
+    },
+    {
+      "gain_frequency_hz": 128,
+      "gain_control_3db_hz": 32.0,
+      "gain_amplitude": 0.06063390625908324,
+      "relative_difference_before_filter": 0.006025738698882915,
+      "relative_difference_at_adc": 7.339343365733256e-17,
+      "distinct_input_relative_difference": 0.05629647814364357
+    },
+    {
+      "gain_frequency_hz": 256,
+      "gain_control_3db_hz": 32.0,
+      "gain_amplitude": 0.031008683647302113,
+      "relative_difference_before_filter": 0.0030886769095955224,
+      "relative_difference_at_adc": 6.364924364272778e-17,
+      "distinct_input_relative_difference": 0.05589285888286765
+    }
+  ],
+  "grid_convergence_max_difference": 7.979727989493313e-17,
+  "equivalent_inputs": [
+    {
+      "schedule": "fixed_low_gain",
+      "assumed_cubic": 0.0,
+      "iterations": 0,
+      "adc_relative_fit_error": 4.590730886091331e-15,
+      "input_relative_error": 0.024777737953188588,
+      "output_real_degrees_of_freedom": 97,
+      "unknowns_with_cubic_parameter": 98,
+      "linear_input_jacobian_condition": 1.000000000000005
+    },
+    {
+      "schedule": "fixed_low_gain",
+      "assumed_cubic": 0.05,
+      "iterations": 2,
+      "adc_relative_fit_error": 1.3645375417983697e-13,
+      "input_relative_error": 0.016094648613873802,
+      "output_real_degrees_of_freedom": 97,
+      "unknowns_with_cubic_parameter": 98,
+      "linear_input_jacobian_condition": 1.000000000000005
+    },
+    {
+      "schedule": "fixed_low_gain",
+      "assumed_cubic": 0.15,
+      "iterations": 3,
+      "adc_relative_fit_error": 4.656505313669469e-15,
+      "input_relative_error": 4.648092805332408e-15,
+      "output_real_degrees_of_freedom": 97,
+      "unknowns_with_cubic_parameter": 98,
+      "linear_input_jacobian_condition": 1.000000000000005
+    },
+    {
+      "schedule": "fixed_low_gain",
+      "assumed_cubic": 0.3,
+      "iterations": 3,
+      "adc_relative_fit_error": 4.731642046971719e-15,
+      "input_relative_error": 0.021517011217665787,
+      "output_real_degrees_of_freedom": 97,
+      "unknowns_with_cubic_parameter": 98,
+      "linear_input_jacobian_condition": 1.000000000000005
+    },
+    {
+      "schedule": "smooth_gain_16hz",
+      "assumed_cubic": 0.0,
+      "iterations": 0,
+      "adc_relative_fit_error": 5.010439355593482e-15,
+      "input_relative_error": 0.06448700065715715,
+      "output_real_degrees_of_freedom": 97,
+      "unknowns_with_cubic_parameter": 98,
+      "linear_input_jacobian_condition": 1.8900057072591907
+    },
+    {
+      "schedule": "smooth_gain_16hz",
+      "assumed_cubic": 0.05,
+      "iterations": 3,
+      "adc_relative_fit_error": 4.8186312079950656e-15,
+      "input_relative_error": 0.03956657556661122,
+      "output_real_degrees_of_freedom": 97,
+      "unknowns_with_cubic_parameter": 98,
+      "linear_input_jacobian_condition": 1.8900057072591907
+    },
+    {
+      "schedule": "smooth_gain_16hz",
+      "assumed_cubic": 0.15,
+      "iterations": 3,
+      "adc_relative_fit_error": 3.971591419180626e-13,
+      "input_relative_error": 2.5946694914642787e-13,
+      "output_real_degrees_of_freedom": 97,
+      "unknowns_with_cubic_parameter": 98,
+      "linear_input_jacobian_condition": 1.8900057072591907
+    },
+    {
+      "schedule": "smooth_gain_16hz",
+      "assumed_cubic": 0.3,
+      "iterations": 4,
+      "adc_relative_fit_error": 4.8438642913745505e-15,
+      "input_relative_error": 0.04449307213433908,
+      "output_real_degrees_of_freedom": 97,
+      "unknowns_with_cubic_parameter": 98,
+      "linear_input_jacobian_condition": 1.8900057072591907
+    },
+    {
+      "schedule": "control_limited_gain_16hz",
+      "assumed_cubic": 0.0,
+      "iterations": 0,
+      "adc_relative_fit_error": 4.7433536395649576e-15,
+      "input_relative_error": 0.06281837270078391,
+      "output_real_degrees_of_freedom": 97,
+      "unknowns_with_cubic_parameter": 98,
+      "linear_input_jacobian_condition": 1.7603250794538072
+    },
+    {
+      "schedule": "control_limited_gain_16hz",
+      "assumed_cubic": 0.05,
+      "iterations": 3,
+      "adc_relative_fit_error": 4.911402026795594e-15,
+      "input_relative_error": 0.03870950983343687,
+      "output_real_degrees_of_freedom": 97,
+      "unknowns_with_cubic_parameter": 98,
+      "linear_input_jacobian_condition": 1.7603250794538072
+    },
+    {
+      "schedule": "control_limited_gain_16hz",
+      "assumed_cubic": 0.15,
+      "iterations": 3,
+      "adc_relative_fit_error": 2.2592653897179945e-13,
+      "input_relative_error": 1.506980560321772e-13,
+      "output_real_degrees_of_freedom": 97,
+      "unknowns_with_cubic_parameter": 98,
+      "linear_input_jacobian_condition": 1.7603250794538072
+    },
+    {
+      "schedule": "control_limited_gain_16hz",
+      "assumed_cubic": 0.3,
+      "iterations": 4,
+      "adc_relative_fit_error": 4.7486039473068604e-15,
+      "input_relative_error": 0.043982490170547915,
+      "output_real_degrees_of_freedom": 97,
+      "unknowns_with_cubic_parameter": 98,
+      "linear_input_jacobian_condition": 1.7603250794538072
+    }
+  ],
+  "known_input_oracle_alpha": 0.1499999999999999,
+  "interpretation": "All three schedules admit exact fits at distinct nonlinear coefficients. The full-band unknown input absorbs the gain-conditioned distortion. Fast gain sidebands are also removed by the common analog low-pass."
+}

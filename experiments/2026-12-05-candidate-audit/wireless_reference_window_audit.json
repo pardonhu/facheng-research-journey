@@ -1,0 +1,178 @@
+{
+  "kind": "original exact toy enumeration, not hardware or channel trace",
+  "horizon": 8,
+  "overlap_width_slots": 1,
+  "uniform_window_start": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "additional_probe_budget": 2,
+  "fields_per_probe": 3,
+  "common_monitoring_fields": 8,
+  "maximum_total_fields": 14,
+  "no_precursor": {
+    "enumerated_schedules": 37,
+    "best_fixed_periodic": {
+      "exact": "1/4",
+      "probability": 0.25
+    },
+    "best_any_schedule": {
+      "exact": "1/4",
+      "probability": 0.25
+    },
+    "optimal_causal_uninformative_cue": {
+      "exact": "1/4",
+      "probability": 0.25
+    },
+    "fixed_optima": [
+      {
+        "period": 3,
+        "offset": 2,
+        "slots": [
+          2,
+          5
+        ]
+      },
+      {
+        "period": 4,
+        "offset": 0,
+        "slots": [
+          0,
+          4
+        ]
+      },
+      {
+        "period": 4,
+        "offset": 1,
+        "slots": [
+          1,
+          5
+        ]
+      },
+      {
+        "period": 4,
+        "offset": 2,
+        "slots": [
+          2,
+          6
+        ]
+      },
+      {
+        "period": 4,
+        "offset": 3,
+        "slots": [
+          3,
+          7
+        ]
+      },
+      {
+        "period": 5,
+        "offset": 0,
+        "slots": [
+          0,
+          5
+        ]
+      },
+      {
+        "period": 5,
+        "offset": 1,
+        "slots": [
+          1,
+          6
+        ]
+      },
+      {
+        "period": 5,
+        "offset": 2,
+        "slots": [
+          2,
+          7
+        ]
+      },
+      {
+        "period": 6,
+        "offset": 0,
+        "slots": [
+          0,
+          6
+        ]
+      },
+      {
+        "period": 6,
+        "offset": 1,
+        "slots": [
+          1,
+          7
+        ]
+      },
+      {
+        "period": 7,
+        "offset": 0,
+        "slots": [
+          0,
+          7
+        ]
+      }
+    ]
+  },
+  "perfect_measured_cue": {
+    "hit_probability": 1,
+    "false_positive_probability": 0,
+    "threshold": {
+      "exact": "1",
+      "probability": 1.0
+    },
+    "optimal_causal_dp": {
+      "exact": "1",
+      "probability": 1.0
+    },
+    "bridge_fields_used": 3
+  },
+  "noisy_measured_cue": {
+    "hit_probability": 0.75,
+    "false_positive_probability": 0.25,
+    "threshold": {
+      "exact": "19473/32768",
+      "probability": 0.594268798828125
+    },
+    "optimal_causal_dp": {
+      "exact": "19473/32768",
+      "probability": 0.594268798828125
+    },
+    "independent_trace_enumeration": {
+      "exact": "19473/32768",
+      "probability": 0.594268798828125
+    },
+    "enumerated_worlds": 2048
+  },
+  "future_oracle_upper_bound": {
+    "exact": "1",
+    "probability": 1.0
+  },
+  "press2muscle_equation_2_check": {
+    "correct_transition": {
+      "mse": 0.0,
+      "delta_match": 0.0,
+      "plain_smoothness": 1.0,
+      "paper_combined_lambda_0_1": 0.0
+    },
+    "flat_average": {
+      "mse": 0.25,
+      "delta_match": 1.0,
+      "plain_smoothness": 0.0,
+      "paper_combined_lambda_0_1": 0.35
+    },
+    "correct_slope_wrong_offset": {
+      "mse": 1.0,
+      "delta_match": 0.0,
+      "plain_smoothness": 1.0,
+      "paper_combined_lambda_0_1": 1.0
+    }
+  }
+}
