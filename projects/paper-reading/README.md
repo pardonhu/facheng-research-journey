@@ -174,6 +174,14 @@
 | [增益干预](2026-12-05.md#gain-intervention) | 固定模拟低通后的等观测反例与局部不可辨认证明 | 淘汰全盲、输入和保留输出占同一有限傅里叶空间的版本；额外观测须重新查新 |
 | [采样保护](2026-12-05.md#sampling-protection) | 固定非均匀采样加选择重传覆盖4/4、11/11损失分支，达到2+e发送下界 | 淘汰完整缓存、采传可分阶段的当前构造；实际ADC污染与其他必要约束待测 |
 
+[12月6日按直接近邻重新筛查](2026-12-06.md)：保留两条有构造、待首验的机制假设，第三项撤下推荐。尚未找齐三个满足要求的新方案。
+
+| 编号与日期 | 研究问题 | 方向 | 本次新增与状态 |
+| --- | --- | --- | --- |
+| [2026-12-06-I25](2026-12-06.md#idea-25) | 头部位置未定时，能否通过动作等价解析和概率界提前分流 | FastSET、可编程无线接收机 | 精确小码存在74/1000个动作先可判样本；函数计算、语义因子与部分译码已有近邻，低成本状态表示及同预算优势待验证 |
+| [2026-12-06-I26](2026-12-06.md#idea-26) | 标签携带一致区域片编号，能否减少动态区域交付的完整成本 | 低功耗通信与感知交叉 | 理想模型排除跨片混配，补动态区域反例；普通正交码打平、功率分摊与二值开关尚未过关，列高风险首验假设 |
+| [2026-12-06-I27](2026-12-06.md#idea-27) | 数据前缀诊断或多链路接收门控能否形成新机制 | 实时无线组网、UWB | 当前机制淘汰：完整联合DP与普通树同为0.81；PARIS、Shuffle、CAST已有关键动作，未得到独立新增机制 |
+
 ## 耗时与用量测量
 
 后续每批记录检索开始、正文与图表核对、练习完成和上传结束的时间；如并行处理，分别区分单篇经过时间与整批总时间。记录所选重点和完成程度，使不同批次可比较，不把未实测的时间填成实际值。
@@ -297,11 +305,20 @@
 | [2026-12-03](2026-12-03.md) | Hornbill、FlexNN、Panopticus、ADMarker（4篇新主会）；B²LoRa复读 | 条件识别、完整切换、适应粒度、标签与任务共同条件、输入与处理分因 | 完整英文改稿、九项新增/深化案例、三项表达；I22–I24近邻审查与三项机制检查 |
 | [2026-12-04](2026-12-04.md) | MoiréVib、Delta（2篇新主会）；三候选直接近邻专项阅读 | 第二观测的职责、整体与分组指标、组件对照、查询的决策对象 | 英文改稿与图文方案、六项写作案例；参考交接、增益干预和采样歧义的可复算检查 |
 | [2026-12-05](2026-12-05.md) | Press2Muscle、AirTouch、Asteroid、AdaptQNet（4篇新主会） | 替代解释、控制动作与输出、完整成本、恢复取舍与公式实际作用 | 八条改稿案例、完整英文与图文练习、三项表达；三个候选经精确枚举、下界或等观测反例撤下当前构造 |
+| [2026-12-06](2026-12-06.md) | Serena（1篇新主会）；接收机、区域通信及UWB的直接近邻专项阅读 | 决策与完整恢复、区域与符号指标、同信息比较、动作及成本 | 八条写作案例、英文与图文练习、三个可复算脚本；I25/I26保留首验假设，I27淘汰当前构造 |
 
 ## 改稿案例检索
 
 | 维度 | 适用章节 | 改稿触发条件 | 具体改法 | 案例与来源 | 适用边界 |
 | --- | --- | --- | --- | --- | --- |
+| 结果解释、指标定义 | 参数与消融 | 用一个performance概括相反变化 | 同配置并列可靠性与空间范围，解释增加约束的代价 | [Serena SER-01](2026-12-06-serena.md)，§5.2、图20、表1 | 保留共同配置、测量范围和统计单位 |
+| 成本核算、证据可信度 | 实现与实验总结 | 组件数字或仿真速率替代应用成本 | 区分组件、整机和区域覆盖周期，核对单位与计算输入 | [Serena SER-02](2026-12-06-serena.md)，§4.2、§5.2.4、§5.4 | 算术检查不代替实测，格点不代表连续空间 |
+| 实验过渡、图文解释 | Evaluation、组件代价 | 总体吞吐后堆消融而未交代问题 | 改变一种内容结构，连接机制开销和最终吞吐，解释负载依赖 | [Hades近邻阅读](2026-12-06-systems.md)，§6.1、§6.3、图10 | 共同业务与资源；原图不证明新候选 |
+| 指标、结论可信度 | 方法验证、性能结果 | 消息更新少被写成快，动作确定被写成数据恢复 | 区分动作、头部、全包三个事件，计算解析、排序、恢复及回退 | [局部译码核查](2026-12-06-systems.md)，OLBP §IV–V及小码算例 | 操作数和后验枚举不能代替实际NR耗时 |
+| 指标定义、实验衔接 | 区域覆盖实验 | 报局部BER却结论写完整区域交付 | 定义完整消息的空间和时间单位，分别报告覆盖、越界与时延 | [区域编码首验](2026-12-06-sensing.md)，Serena §5.4 | 与网格、消息长度和重发规则一致 |
+| 图文搭配、研究判断 | 动机与机制验证 | 用消除干扰描述未解释的新码 | 先画目标与交叉组合，再标编号改变的判决，最后接波形验证 | [区域匹配反例](2026-12-06-sensing.md)，Serena Fig.7–8及原创构造 | 理想匹配不证明噪声、多径及开关性能 |
+| 实验设计、论证 | Evaluation、机制分析 | 总体改善后直接归给机制 | 量化动作频率、有效率和代价，增加同信息比较 | [发送者相关性阅读](2026-12-06-wireless.md)，ICNP 2014 §VII-A、Fig.9–13 | 原文为记录重放，反事实解释需匹配观测 |
+| 创新定位、可信度 | Motivation、Evaluation | 弱摘要对手或合成数值被写成系统突破 | 加完整联合规划与小型通用模型，分开信息价值、计算和系统收益 | [联合诊断淘汰审计](2026-12-06-wireless.md)，Multi-Slot Sensing §§II–IV | 联合决策已有方法，新增结构须有实际证据 |
 | 实验论证、篇章衔接 | Evaluation、机制验证 | 总体准确度直接跳到学到了目标机制 | 写出总体实验仍容许的替代解释，再用限制该解释条件的对照连接观测与结论 | [Press2Muscle](2026-12-05-wireless.md)，§3.2、§6.3–6.4，PDF pp.4–5、10–11 | 所测条件中的预测能力不等于唯一反演 |
 | 数学意义、结果解释 | Objective、Ablation | 模块名替代公式作用，变化符号误导读者 | 对照预测与真值的差分，用两点例核验惩罚对象；表格说明参照与好坏方向 | [Press2Muscle](2026-12-05-wireless.md)，式(2)、表2，PDF pp.7、11 | 差分匹配仍有整体偏置；缺失的绝对误差不倒造 |
 | 模型、篇章 | 方法输入与特征设计 | 多源融合没有解释新增量的作用 | 先写控制动作怎样改变可见输出，再用关系确定需要联合读出的量 | [AirTouch](2026-12-05-sensing.md)，§4.1，PDF pp.4–5 | 关系须匹配当前硬件；互补输入不自动证明跨域收益 |
@@ -1105,6 +1122,12 @@
 
 | 收录日期 | 会议 | 论文 | DOI 或会议索引 |
 | --- | --- | --- | --- |
+| [2026-12-06](2026-12-06-serena.md) | MobiCom 2026 | Spatially Selective Radar Backscatter Communication（Serena） | [10.1145/3795866.3796675](https://doi.org/10.1145/3795866.3796675) |
+| [2026-12-06](2026-12-06-systems.md) | 预印本；直接近邻 | Hades: Hierarchical Adaptable Decoding for Efficient and Elastic vRAN | [arXiv:2502.00603v1](https://arxiv.org/abs/2502.00603v1) |
+| [2026-12-06](2026-12-06-wireless.md) | ICNP 2014；直接近邻 | Exploiting Sender-Based Link Correlation in Wireless Sensor Networks | [10.1109/ICNP.2014.67](https://doi.org/10.1109/ICNP.2014.67) |
+| [2026-12-06](2026-12-06-wireless.md) | IEEE Communications Letters 2013；直接近邻 | Throughput Optimal Multi-Slot Sensing Procedure for a Cognitive Radio | [10.1109/LCOMM.2013.102613.131825](https://doi.org/10.1109/LCOMM.2013.102613.131825) |
+| [2026-12-06](2026-12-06-wireless.md) | IEEE TII 2016；直接近邻 | End-to-End Reliability-Aware Scheduling for Wireless Sensor Networks | [10.1109/TII.2014.2382335](https://doi.org/10.1109/TII.2014.2382335) |
+| [2026-12-06](2026-12-06-wireless.md) | IEEE OJVT 2024；直接近邻 | Preamble Arbitration Rule and Interference Suppression-Based Polling Medium Access Control for In-Vehicle Ultra-Wideband Networks | [10.1109/OJVT.2024.3474430](https://doi.org/10.1109/OJVT.2024.3474430) |
 | [2026-12-05](2026-12-05-wireless.md) | MobiCom 2026 | Exploring the Feasibility of Full-Body Muscle Activation Sensing with Insole Pressure Sensors（Press2Muscle） | [10.1145/3795866.3796700](https://doi.org/10.1145/3795866.3796700) |
 | [2026-12-05](2026-12-05-sensing.md) | MobiCom 2024 | Foes or Friends: Embracing Ground Effect for Edge Detection on Lightweight Drones（AirTouch） | [10.1145/3636534.3690699](https://doi.org/10.1145/3636534.3690699) |
 | [2026-12-05](2026-12-05-systems.md) | MobiCom 2024 | Asteroid: Resource-Efficient Hybrid Pipeline Parallelism for Collaborative DNN Training on Heterogeneous Edge Devices | [10.1145/3636534.3649363](https://doi.org/10.1145/3636534.3649363) |

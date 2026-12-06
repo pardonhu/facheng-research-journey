@@ -1,0 +1,98 @@
+{
+  "model": "13-bit original linear code; exact erasures; four possible header locations",
+  "messages": 256,
+  "observed_bits": 5,
+  "masks": 1287,
+  "counts": {
+    "nonempty_observations": 40960,
+    "ambiguous_offset": 35056,
+    "same_action": 2778,
+    "different_actions": 32278
+  },
+  "examples": {
+    "same_action": {
+      "observed_positions_zero_based": [
+        0,
+        2,
+        3,
+        4,
+        8
+      ],
+      "observed_values": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "candidate_messages": [
+        0,
+        2,
+        32,
+        34,
+        128,
+        130,
+        160,
+        162
+      ],
+      "possible_offsets": [
+        0,
+        2
+      ],
+      "possible_actions": [
+        0
+      ]
+    },
+    "different_actions": {
+      "observed_positions_zero_based": [
+        0,
+        2,
+        3,
+        4,
+        8
+      ],
+      "observed_values": [
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "candidate_messages": [
+        1,
+        3,
+        33,
+        35,
+        129,
+        131,
+        161,
+        163
+      ],
+      "possible_offsets": [
+        1,
+        3
+      ],
+      "possible_actions": [
+        0,
+        1
+      ]
+    }
+  },
+  "scope": "counts and examples describe exact erasure enumeration; the separate exact_awgn_posterior block audits a noisy tiny-code model; neither establishes practical BP or runtime gain",
+  "oracle_enumerations": 329472,
+  "exact_awgn_posterior": {
+    "seed": 20261206,
+    "samples": 1000,
+    "sigma": 0.65,
+    "delta": 0.01,
+    "counts": {
+      "action_ready": 837,
+      "accepted_action_errors": 0,
+      "header_ready": 763,
+      "action_ready_header_uncertain": 74
+    },
+    "conditional_expected_action_error": 0.000831010353216346,
+    "scope": "exact tiny-code posterior; not a practical bound or decoder speed comparison"
+  },
+  "candidate_status": "research hypothesis requiring efficient bounded parser and matched strong baselines"
+}

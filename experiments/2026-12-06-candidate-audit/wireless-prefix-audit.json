@@ -1,0 +1,104 @@
+{
+  "scope": "constructed finite-state information audit; no deployment measurements",
+  "states": [
+    {
+      "u": 0,
+      "v": 0,
+      "successful_C_mode": 0,
+      "probability": 0.25
+    },
+    {
+      "u": 0,
+      "v": 1,
+      "successful_C_mode": 1,
+      "probability": 0.25
+    },
+    {
+      "u": 1,
+      "v": 0,
+      "successful_C_mode": 1,
+      "probability": 0.25
+    },
+    {
+      "u": 1,
+      "v": 1,
+      "successful_C_mode": 0,
+      "probability": 0.25
+    }
+  ],
+  "A_B_delivery_probability": 0.9,
+  "all_attempts_cost_slots": 1,
+  "diagnostic_feature_extra_airtime_slots": 0,
+  "this_zero_airtime_assumption_requires_measurement": true,
+  "conditional_C_mode0_success_from_either_single_feature": {
+    "diagnostic_0=0": 0.5,
+    "diagnostic_0=1": 0.5,
+    "diagnostic_1=0": 0.5,
+    "diagnostic_1=1": 0.5
+  },
+  "results": [
+    {
+      "deadline_slots": 3,
+      "joint_prefix": 0.81,
+      "full_joint_belief_dp": {
+        "completion": 0.81,
+        "fraction": "81/100",
+        "cached_states": 52
+      },
+      "pairwise_summary_prefix_then_alternate_C": 0.405
+    },
+    {
+      "deadline_slots": 4,
+      "joint_prefix": 0.972,
+      "full_joint_belief_dp": {
+        "completion": 0.972,
+        "fraction": "243/250",
+        "cached_states": 85
+      },
+      "pairwise_summary_prefix_then_alternate_C": 0.891
+    },
+    {
+      "deadline_slots": 5,
+      "joint_prefix": 0.9963,
+      "full_joint_belief_dp": {
+        "completion": 0.9963,
+        "fraction": "9963/10000",
+        "cached_states": 118
+      },
+      "pairwise_summary_prefix_then_alternate_C": 0.98415
+    },
+    {
+      "deadline_slots": 6,
+      "joint_prefix": 0.99954,
+      "full_joint_belief_dp": {
+        "completion": 0.99954,
+        "fraction": "49977/50000",
+        "cached_states": 151
+      },
+      "pairwise_summary_prefix_then_alternate_C": 0.99792
+    }
+  ],
+  "same_information_depth2_decision_tree_deadline3": 0.81,
+  "one_diagnostic_only_deadline3": 0.405,
+  "negative_control_independent_hidden_target_deadline3": 0.405,
+  "stale_state_before_C_deadline3": [
+    {
+      "reset_probability": 0,
+      "joint_prefix_completion": 0.81
+    },
+    {
+      "reset_probability": 0.25,
+      "joint_prefix_completion": 0.70875
+    },
+    {
+      "reset_probability": 0.5,
+      "joint_prefix_completion": 0.6075
+    },
+    {
+      "reset_probability": 1,
+      "joint_prefix_completion": 0.405
+    }
+  ],
+  "deadline3_extra_nonoverlapping_telemetry_time_positive": 0.0,
+  "interpretation": "joint features can matter; DP and a small tree already attain the same result. Novelty and physical occurrence remain unproven."
+}

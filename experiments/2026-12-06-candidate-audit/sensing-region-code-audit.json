@@ -1,0 +1,197 @@
+{
+  "model": "Exhaustive ideal discrete range-bin/code-membership audit; not a hardware simulation",
+  "mirror": {
+    "wall": "x=0",
+    "physical_radar": [
+      2.0,
+      3.0
+    ],
+    "virtual_radar": [
+      -2.0,
+      3.0
+    ],
+    "tags": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        4.0,
+        0.0
+      ],
+      [
+        5.0,
+        5.0
+      ],
+      [
+        2.0,
+        7.0
+      ]
+    ],
+    "tag_slope_tests": 12,
+    "max_beat_frequency_difference_hz": 3.637978807091713e-12,
+    "conclusion": "A common planar reflection is jointly consistent for all tags and slopes; this test rejects slope-plus-multitag consistency as a complete NLoS cure."
+  },
+  "two_boxes": {
+    "pieces": 2,
+    "width_bins": 2,
+    "payload_symbols": 4,
+    "target_tuples": 8,
+    "naive_union_tuples": 16,
+    "geometric_embedding": {
+      "base_range_units": 12,
+      "tag_separation_units": 6,
+      "all_tuples_triangle_feasible": true
+    },
+    "naive_outside_accepts": 8,
+    "ideal_labeled_accepts_per_payload": [
+      8,
+      8,
+      8,
+      8
+    ],
+    "all_payload_wrong_or_outside_decodes": 0,
+    "exhaustive_tests": 144,
+    "uniform_cell_scan_slots": 8,
+    "adaptive_rectangle_scan_slots": 2,
+    "orthogonal_label_chips_lower_bound": 2,
+    "binary_label_chips_including_phase_pilot": 2,
+    "ideal_latency_ratio_adaptive_over_binary": 1.0,
+    "tones_per_tag": 4,
+    "equal_power_per_tone_loss_db": 6.020599913279624,
+    "per_point_energy_relative_to_one_full_power_slot": 0.5,
+    "payload_harmonic_spacing_bins": 6,
+    "allocated_modulation_span_bins_all_payloads": 23,
+    "receiver_region_configuration_bits": 0,
+    "tag_region_configuration_lower_bound_bits_arbitrary_mask": 25,
+    "limitations": [
+      "Perfect label detection and arbitrary complex tone synthesis are assumed.",
+      "No binary-switch harmonics, intermodulation, CFO, multipath, or noise tested.",
+      "Projection sets do not overlap; overlapping labels may need longer codes.",
+      "Frequency guard consumes spectrum and scales with payload alphabet.",
+      "Mask-description bound applies to arbitrary equally-sized masks, not this structured region.",
+      "A receiver given the target region can filter locally; its update cost cannot be silently waived."
+    ]
+  },
+  "eight_singleton_pieces": {
+    "pieces": 8,
+    "width_bins": 1,
+    "payload_symbols": 4,
+    "target_tuples": 8,
+    "naive_union_tuples": 64,
+    "geometric_embedding": {
+      "base_range_units": 30,
+      "tag_separation_units": 15,
+      "all_tuples_triangle_feasible": true
+    },
+    "naive_outside_accepts": 56,
+    "ideal_labeled_accepts_per_payload": [
+      8,
+      8,
+      8,
+      8
+    ],
+    "all_payload_wrong_or_outside_decodes": 0,
+    "exhaustive_tests": 900,
+    "uniform_cell_scan_slots": 8,
+    "adaptive_rectangle_scan_slots": 8,
+    "orthogonal_label_chips_lower_bound": 8,
+    "binary_label_chips_including_phase_pilot": 4,
+    "ideal_latency_ratio_adaptive_over_binary": 2.0,
+    "tones_per_tag": 8,
+    "equal_power_per_tone_loss_db": 9.030899869919436,
+    "per_point_energy_relative_to_one_full_power_slot": 0.5,
+    "payload_harmonic_spacing_bins": 15,
+    "allocated_modulation_span_bins_all_payloads": 59,
+    "receiver_region_configuration_bits": 0,
+    "tag_region_configuration_lower_bound_bits_arbitrary_mask": 48,
+    "limitations": [
+      "Perfect label detection and arbitrary complex tone synthesis are assumed.",
+      "No binary-switch harmonics, intermodulation, CFO, multipath, or noise tested.",
+      "Projection sets do not overlap; overlapping labels may need longer codes.",
+      "Frequency guard consumes spectrum and scales with payload alphabet.",
+      "Mask-description bound applies to arbitrary equally-sized masks, not this structured region.",
+      "A receiver given the target region can filter locally; its update cost cannot be silently waived."
+    ]
+  },
+  "dynamic_region_vs_static_many_to_one": {
+    "region_a": [
+      [
+        0,
+        0
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        6,
+        6
+      ],
+      [
+        8,
+        8
+      ],
+      [
+        10,
+        10
+      ],
+      [
+        12,
+        12
+      ],
+      [
+        14,
+        14
+      ]
+    ],
+    "region_b": [
+      [
+        0,
+        2
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        10,
+        12
+      ],
+      [
+        12,
+        14
+      ],
+      [
+        14,
+        0
+      ]
+    ],
+    "same_marginal_frequency_sets": true,
+    "intersection_size": 0,
+    "possible_permutation_regions": 40320,
+    "exact_permutation_description_bits_lower_bound": 16,
+    "exhaustive_payload_position_tests": 1800,
+    "all_payload_wrong_or_outside_decodes": 0,
+    "static_decoder_result": "With the same waveform and no region side information, one fixed acceptance mask cannot equal both disjoint target masks. A single fixed region can be preinstalled and may need no labels.",
+    "candidate_change": "Keep tones fixed and permute the region labels on tag B; the common-label rule then changes the accepted matching without a receiver update.",
+    "scope": "Ideal label-membership check and information requirement only. Other transmitter changes available to the baseline are not exhaustively optimized."
+  },
+  "decision": "Ordinary orthogonal-label concurrency has no timing gain over adaptive rectangle scanning. Binary labels leave a high-SNR hypothesis, with phase-pilot, spectrum, power, and binary-switch feasibility still unresolved."
+}
