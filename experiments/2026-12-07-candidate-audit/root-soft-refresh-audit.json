@@ -1,0 +1,22 @@
+{
+  "model": "8 information bits, 5 parity bits; known exact delta; BPSK/AWGN; uniform prior",
+  "trials": 600,
+  "deltas": [
+    0,
+    1,
+    3,
+    16,
+    85,
+    255
+  ],
+  "same_final_decision": 600,
+  "max_posterior_difference": 6.661338147750939e-16,
+  "conclusion": "With identical evidence and no artificial ACK wait, coordinate migration adds no decoding information over ordinary IR in old coordinates.",
+  "not_tested": [
+    "BP runtime",
+    "uncertain delta",
+    "source compression",
+    "wireless hardware",
+    "complete packet overhead"
+  ]
+}

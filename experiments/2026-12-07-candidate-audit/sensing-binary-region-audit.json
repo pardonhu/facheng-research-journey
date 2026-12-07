@@ -1,0 +1,187 @@
+{
+  "experiment": "I26 actual two-state switch Fourier and necessary-energy audit",
+  "parameters": {
+    "N": 4096,
+    "seed": 20261207,
+    "payload_bins": [
+      64,
+      128,
+      192,
+      256
+    ],
+    "receiver_band": [
+      1,
+      256
+    ],
+    "chip_duration": 1,
+    "reflection_states": [
+      -1,
+      1
+    ]
+  },
+  "baseline": {
+    "optimized_single_tone_positive_bin_power_min": 0.4001836533356877,
+    "max": 0.405284734569352,
+    "continuous_limit_4_over_pi_squared": 0.4052847345693511,
+    "ordinary_codebook": "eight fixed valid tuples, one chip; target-map information preinstalled; incompatible with dynamic target absent update"
+  },
+  "results": [
+    {
+      "K": 2,
+      "code_chips": 2,
+      "phase_trials": 65,
+      "valid_trials": 65,
+      "selected_trial": 31,
+      "phase_radians": [
+        4.609730149563274,
+        0.7866259616650084
+      ],
+      "selected": {
+        "worst_piece_positive_bin_energy": 0.32371363343172244,
+        "best_piece_positive_bin_energy": 0.3292564901832084,
+        "minimum_signed_pilot_bit_product": 0.16185681671586116,
+        "mean_positive_receive_band_power": 0.40491761169245793,
+        "mean_positive_target_tone_power": 0.32654517521946413
+      },
+      "zero_phase": {
+        "worst_piece_positive_bin_energy": 0.3160789337878395,
+        "best_piece_positive_bin_energy": 0.3327659005029138,
+        "minimum_signed_pilot_bit_product": 0.15803946689391973,
+        "mean_positive_receive_band_power": 0.4055121721978839,
+        "mean_positive_target_tone_power": 0.32659966849389827
+      },
+      "double_sample_resolution": {
+        "worst_piece_positive_bin_energy": 0.3264178821028891,
+        "best_piece_positive_bin_energy": 0.3290218732400353,
+        "minimum_signed_pilot_bit_product": 0.16320894105144448,
+        "mean_positive_receive_band_power": 0.4056345408535207,
+        "mean_positive_target_tone_power": 0.32800732734278726
+      },
+      "noiseless": {
+        "checks": 288,
+        "errors": 0,
+        "correct_target_accepts": 16,
+        "false_accepts": 0,
+        "amplitude_threshold": 0.20115716288257127,
+        "error_examples": []
+      },
+      "one_block_energy_ratio_to_scan_lower_bound": 0.8089126847971984,
+      "energy_matching_full_repeats": 2,
+      "energy_matching_chips": 4,
+      "optimistic_continuous_energy_matching_chips": 2.4724547378082193,
+      "scan_chips": 2,
+      "parseval_continuous_chip_lower_bound": 1.6007346133427507,
+      "decision": "reject this clipped-sum construction"
+    },
+    {
+      "K": 4,
+      "code_chips": 3,
+      "phase_trials": 65,
+      "valid_trials": 65,
+      "selected_trial": 6,
+      "phase_radians": [
+        0.2886619063072819,
+        0.7022001425676407,
+        2.928453502859334,
+        0.6423940340852324
+      ],
+      "selected": {
+        "worst_piece_positive_bin_energy": 0.2672619229637926,
+        "best_piece_positive_bin_energy": 0.2864544447633047,
+        "minimum_signed_pilot_bit_product": 0.08567907573727077,
+        "mean_positive_receive_band_power": 0.4107113988515101,
+        "mean_positive_target_tone_power": 0.36889366289675923
+      },
+      "zero_phase": {
+        "worst_piece_positive_bin_energy": 0.2153478947306388,
+        "best_piece_positive_bin_energy": 0.23446053019370222,
+        "minimum_signed_pilot_bit_product": 0.026831169941949014,
+        "mean_positive_receive_band_power": 0.400771871492301,
+        "mean_positive_target_tone_power": 0.2985881455767059
+      },
+      "double_sample_resolution": {
+        "worst_piece_positive_bin_energy": 0.27195490356754715,
+        "best_piece_positive_bin_energy": 0.28730573407526416,
+        "minimum_signed_pilot_bit_product": 0.08724871317212854,
+        "mean_positive_receive_band_power": 0.41125716575882804,
+        "mean_positive_target_tone_power": 0.3704921127631567
+      },
+      "noiseless": {
+        "checks": 1568,
+        "errors": 0,
+        "correct_target_accepts": 32,
+        "false_accepts": 0,
+        "amplitude_threshold": 0.143474789995101,
+        "error_examples": []
+      },
+      "one_block_energy_ratio_to_scan_lower_bound": 0.6678481760463219,
+      "energy_matching_full_repeats": 2,
+      "energy_matching_chips": 6,
+      "optimistic_continuous_energy_matching_chips": 4.4920389208219085,
+      "scan_chips": 4,
+      "parseval_continuous_chip_lower_bound": 3.2014692266855014,
+      "decision": "reject this clipped-sum construction"
+    },
+    {
+      "K": 8,
+      "code_chips": 4,
+      "phase_trials": 65,
+      "valid_trials": 65,
+      "selected_trial": 21,
+      "phase_radians": [
+        2.641139054560513,
+        0.19055746953232225,
+        3.9955177081954067,
+        5.236443585836414,
+        0.8670384864843831,
+        2.325746309740066,
+        2.939885480772551,
+        0.1762367998865857
+      ],
+      "selected": {
+        "worst_piece_positive_bin_energy": 0.15677389535606093,
+        "best_piece_positive_bin_energy": 0.2309269716656605,
+        "minimum_signed_pilot_bit_product": 0.024610933612390605,
+        "mean_positive_receive_band_power": 0.41218215821595006,
+        "mean_positive_target_tone_power": 0.3684608686086495
+      },
+      "zero_phase": {
+        "worst_piece_positive_bin_energy": 0.02317050786097162,
+        "best_piece_positive_bin_energy": 0.24339723585707254,
+        "minimum_signed_pilot_bit_product": 0.0020619718548557865,
+        "mean_positive_receive_band_power": 0.39523805143515783,
+        "mean_positive_target_tone_power": 0.2739087411313976
+      },
+      "double_sample_resolution": {
+        "worst_piece_positive_bin_energy": 0.1568891444518232,
+        "best_piece_positive_bin_energy": 0.22349988843656243,
+        "minimum_signed_pilot_bit_product": 0.02772206687946919,
+        "mean_positive_receive_band_power": 0.41270760690002584,
+        "mean_positive_target_tone_power": 0.36972671250923805
+      },
+      "noiseless": {
+        "checks": 7200,
+        "errors": 0,
+        "correct_target_accepts": 64,
+        "false_accepts": 0,
+        "amplitude_threshold": 0.07265122970758232,
+        "error_examples": []
+      },
+      "one_block_energy_ratio_to_scan_lower_bound": 0.39175487066822706,
+      "energy_matching_full_repeats": 3,
+      "energy_matching_chips": 12,
+      "optimistic_continuous_energy_matching_chips": 10.210466542961138,
+      "scan_chips": 8,
+      "parseval_continuous_chip_lower_bound": 6.402938453371003,
+      "decision": "reject this clipped-sum construction"
+    }
+  ],
+  "limits": [
+    "Fourier grid, static flat unit channel, no AWGN or channel offsets.",
+    "Integer chip duration and full-symbol energy only; no claimed BER equivalence.",
+    "Optimized phase means the best of 65 stated trials, not a global optimum.",
+    "Actual zero-order-held switch Fourier coefficients include sinc and phase factors. Total physical energy is 1 per chip; receiver only keeps bins 1..256.",
+    "Real +/-1 phase reflection is favorable relative to a lossy 0/1 switch.",
+    "Finite-grid rejection does not prove impossibility of all regional codes or of high-SNR latency tradeoffs."
+  ]
+}

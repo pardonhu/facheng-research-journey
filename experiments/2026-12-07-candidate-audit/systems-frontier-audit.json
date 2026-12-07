@@ -1,0 +1,210 @@
+{
+  "scope": "original 13-bit linear code; exact acyclic sum-product; no NR implementation or wall-clock speedup",
+  "code": {
+    "information_bits": 8,
+    "checks": [
+      [
+        0,
+        2,
+        4,
+        6,
+        8
+      ],
+      [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        10
+      ],
+      [
+        2,
+        3,
+        4,
+        5,
+        11
+      ],
+      [
+        4,
+        5,
+        6,
+        7,
+        12
+      ]
+    ],
+    "messages": 256
+  },
+  "state_definition": "pending parity XORs plus unresolved offset/type state, or the resolved action",
+  "layers": [
+    {
+      "cut": 0,
+      "valid_prefixes": 1,
+      "generic_frontier_states": 1,
+      "candidate_states": 1,
+      "canonical_residual_states": 1,
+      "edges_to_next": 2
+    },
+    {
+      "cut": 1,
+      "valid_prefixes": 2,
+      "generic_frontier_states": 2,
+      "candidate_states": 2,
+      "canonical_residual_states": 2,
+      "edges_to_next": 4
+    },
+    {
+      "cut": 2,
+      "valid_prefixes": 4,
+      "generic_frontier_states": 4,
+      "candidate_states": 4,
+      "canonical_residual_states": 4,
+      "edges_to_next": 8
+    },
+    {
+      "cut": 3,
+      "valid_prefixes": 8,
+      "generic_frontier_states": 8,
+      "candidate_states": 8,
+      "canonical_residual_states": 8,
+      "edges_to_next": 16
+    },
+    {
+      "cut": 4,
+      "valid_prefixes": 16,
+      "generic_frontier_states": 16,
+      "candidate_states": 16,
+      "canonical_residual_states": 16,
+      "edges_to_next": 32
+    },
+    {
+      "cut": 5,
+      "valid_prefixes": 32,
+      "generic_frontier_states": 28,
+      "candidate_states": 28,
+      "canonical_residual_states": 28,
+      "edges_to_next": 56
+    },
+    {
+      "cut": 6,
+      "valid_prefixes": 64,
+      "generic_frontier_states": 32,
+      "candidate_states": 32,
+      "canonical_residual_states": 32,
+      "edges_to_next": 64
+    },
+    {
+      "cut": 7,
+      "valid_prefixes": 128,
+      "generic_frontier_states": 32,
+      "candidate_states": 32,
+      "canonical_residual_states": 32,
+      "edges_to_next": 64
+    },
+    {
+      "cut": 8,
+      "valid_prefixes": 256,
+      "generic_frontier_states": 32,
+      "candidate_states": 32,
+      "canonical_residual_states": 32,
+      "edges_to_next": 32
+    },
+    {
+      "cut": 9,
+      "valid_prefixes": 256,
+      "generic_frontier_states": 32,
+      "candidate_states": 32,
+      "canonical_residual_states": 32,
+      "edges_to_next": 32
+    },
+    {
+      "cut": 10,
+      "valid_prefixes": 256,
+      "generic_frontier_states": 16,
+      "candidate_states": 16,
+      "canonical_residual_states": 16,
+      "edges_to_next": 16
+    },
+    {
+      "cut": 11,
+      "valid_prefixes": 256,
+      "generic_frontier_states": 8,
+      "candidate_states": 8,
+      "canonical_residual_states": 8,
+      "edges_to_next": 8
+    },
+    {
+      "cut": 12,
+      "valid_prefixes": 256,
+      "generic_frontier_states": 4,
+      "candidate_states": 4,
+      "canonical_residual_states": 4,
+      "edges_to_next": 4
+    },
+    {
+      "cut": 13,
+      "valid_prefixes": 256,
+      "generic_frontier_states": 2,
+      "candidate_states": 2,
+      "canonical_residual_states": 2,
+      "edges_to_next": 0
+    }
+  ],
+  "same_action_counterexample": {
+    "cut": 6,
+    "prefixes_lsb_first": [
+      "000000",
+      "100000"
+    ],
+    "actions": [
+      0,
+      0
+    ],
+    "boundary_syndromes": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "common_suffix_lsb_first": "0000000",
+    "suffix_legal": [
+      true,
+      false
+    ],
+    "meaning": "merging by action alone loses the future parity constraint; counting both prefix masses under this suffix doubles their joint likelihood when their prefix weights are equal"
+  },
+  "posterior_check": {
+    "seed": 20261207,
+    "samples": 1000,
+    "sigma": 0.65,
+    "common_error_threshold": 0.010000000000000009,
+    "action_ready": 835,
+    "maximum_absolute_error_vs_enumeration": 4.440892098500626e-16,
+    "candidate_and_baseline_posteriors_identical": true
+  },
+  "costs": {
+    "generic_online_edge_products": 338,
+    "candidate_online_edge_products": 338,
+    "naive_enumeration_likelihood_products": 3328,
+    "maximum_frontier_states": 32,
+    "maximum_full_prefixes": 256,
+    "offline_compilation": "enumerates all 256 codewords and their prefixes; excluded from online edge count and explicitly not claimed scalable"
+  },
+  "decision": "downgrade current construction: action+boundary-state merging exactly reproduces the generic trellis; no independent algorithmic gain in this matched audit"
+}

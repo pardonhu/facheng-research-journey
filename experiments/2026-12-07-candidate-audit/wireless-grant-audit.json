@@ -1,0 +1,154 @@
+{
+  "scope": "constructed state-accounting example; no measured device or network",
+  "cases": 16,
+  "grant_only_wrong_cases": 8,
+  "ordinary_harq_aware_wrong_cases": 0,
+  "decision": "Reject ordinary three-state accounting as an independent new mechanism.",
+  "caution": "This does not establish how the published GBR-CC implementation handles HARQ grants.",
+  "rows": [
+    {
+      "bsr_waiting_units": 8,
+      "grant_units": 1,
+      "grant_to_bsr": 0.125,
+      "event_type": "new_data",
+      "true_new_data_waiting_units": 7,
+      "ordinary_harq_aware_counter_units": 7,
+      "grant_only_counter_units": 7
+    },
+    {
+      "bsr_waiting_units": 8,
+      "grant_units": 1,
+      "grant_to_bsr": 0.125,
+      "event_type": "harq_retry",
+      "true_new_data_waiting_units": 8,
+      "ordinary_harq_aware_counter_units": 8,
+      "grant_only_counter_units": 7
+    },
+    {
+      "bsr_waiting_units": 8,
+      "grant_units": 2,
+      "grant_to_bsr": 0.25,
+      "event_type": "new_data",
+      "true_new_data_waiting_units": 6,
+      "ordinary_harq_aware_counter_units": 6,
+      "grant_only_counter_units": 6
+    },
+    {
+      "bsr_waiting_units": 8,
+      "grant_units": 2,
+      "grant_to_bsr": 0.25,
+      "event_type": "harq_retry",
+      "true_new_data_waiting_units": 8,
+      "ordinary_harq_aware_counter_units": 8,
+      "grant_only_counter_units": 6
+    },
+    {
+      "bsr_waiting_units": 8,
+      "grant_units": 3,
+      "grant_to_bsr": 0.375,
+      "event_type": "new_data",
+      "true_new_data_waiting_units": 5,
+      "ordinary_harq_aware_counter_units": 5,
+      "grant_only_counter_units": 5
+    },
+    {
+      "bsr_waiting_units": 8,
+      "grant_units": 3,
+      "grant_to_bsr": 0.375,
+      "event_type": "harq_retry",
+      "true_new_data_waiting_units": 8,
+      "ordinary_harq_aware_counter_units": 8,
+      "grant_only_counter_units": 5
+    },
+    {
+      "bsr_waiting_units": 8,
+      "grant_units": 4,
+      "grant_to_bsr": 0.5,
+      "event_type": "new_data",
+      "true_new_data_waiting_units": 4,
+      "ordinary_harq_aware_counter_units": 4,
+      "grant_only_counter_units": 4
+    },
+    {
+      "bsr_waiting_units": 8,
+      "grant_units": 4,
+      "grant_to_bsr": 0.5,
+      "event_type": "harq_retry",
+      "true_new_data_waiting_units": 8,
+      "ordinary_harq_aware_counter_units": 8,
+      "grant_only_counter_units": 4
+    },
+    {
+      "bsr_waiting_units": 8,
+      "grant_units": 5,
+      "grant_to_bsr": 0.625,
+      "event_type": "new_data",
+      "true_new_data_waiting_units": 3,
+      "ordinary_harq_aware_counter_units": 3,
+      "grant_only_counter_units": 3
+    },
+    {
+      "bsr_waiting_units": 8,
+      "grant_units": 5,
+      "grant_to_bsr": 0.625,
+      "event_type": "harq_retry",
+      "true_new_data_waiting_units": 8,
+      "ordinary_harq_aware_counter_units": 8,
+      "grant_only_counter_units": 3
+    },
+    {
+      "bsr_waiting_units": 8,
+      "grant_units": 6,
+      "grant_to_bsr": 0.75,
+      "event_type": "new_data",
+      "true_new_data_waiting_units": 2,
+      "ordinary_harq_aware_counter_units": 2,
+      "grant_only_counter_units": 2
+    },
+    {
+      "bsr_waiting_units": 8,
+      "grant_units": 6,
+      "grant_to_bsr": 0.75,
+      "event_type": "harq_retry",
+      "true_new_data_waiting_units": 8,
+      "ordinary_harq_aware_counter_units": 8,
+      "grant_only_counter_units": 2
+    },
+    {
+      "bsr_waiting_units": 8,
+      "grant_units": 7,
+      "grant_to_bsr": 0.875,
+      "event_type": "new_data",
+      "true_new_data_waiting_units": 1,
+      "ordinary_harq_aware_counter_units": 1,
+      "grant_only_counter_units": 1
+    },
+    {
+      "bsr_waiting_units": 8,
+      "grant_units": 7,
+      "grant_to_bsr": 0.875,
+      "event_type": "harq_retry",
+      "true_new_data_waiting_units": 8,
+      "ordinary_harq_aware_counter_units": 8,
+      "grant_only_counter_units": 1
+    },
+    {
+      "bsr_waiting_units": 8,
+      "grant_units": 8,
+      "grant_to_bsr": 1.0,
+      "event_type": "new_data",
+      "true_new_data_waiting_units": 0,
+      "ordinary_harq_aware_counter_units": 0,
+      "grant_only_counter_units": 0
+    },
+    {
+      "bsr_waiting_units": 8,
+      "grant_units": 8,
+      "grant_to_bsr": 1.0,
+      "event_type": "harq_retry",
+      "true_new_data_waiting_units": 8,
+      "ordinary_harq_aware_counter_units": 8,
+      "grant_only_counter_units": 0
+    }
+  ]
+}

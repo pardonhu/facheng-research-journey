@@ -1,0 +1,104 @@
+{
+  "seed": 2026120703,
+  "N": 128,
+  "symbols": 24,
+  "gateways": 3,
+  "K": 8,
+  "trials_per_class": 3000,
+  "raw_bits_per_gateway": 3072,
+  "differential_bits_per_gateway": 2944,
+  "quantization": "signed 8 bit each real/imag, clip at +/-4, no fitted range",
+  "assumptions": [
+    "known aligned symbol boundaries",
+    "integer constant CFO",
+    "independent AWGN",
+    "flat unit-amplitude channel",
+    "no preamble, CRC, coding or multipath"
+  ],
+  "results": [
+    {
+      "post_dechirp_energy_db": 3,
+      "per_sample_snr_db": -18.072099696478684,
+      "tpr_vs_noise_at_1pct_fpr": {
+        "raw_moments": 0.04833333333333333,
+        "local_differential": 0.021,
+        "local_peak": 0.16533333333333333,
+        "local_energy": 0.117,
+        "top_k": 0.221,
+        "full_spectrum": 0.112
+      },
+      "tpr_common_vs_independent_packets_at_1pct_fpr": {
+        "raw_moments": 0.012666666666666666,
+        "local_differential": 0.014333333333333333,
+        "local_peak": 0.010333333333333333,
+        "local_energy": 0.012,
+        "top_k": 0.06233333333333333,
+        "full_spectrum": 0.04733333333333333
+      }
+    },
+    {
+      "post_dechirp_energy_db": 6,
+      "per_sample_snr_db": -15.072099696478684,
+      "tpr_vs_noise_at_1pct_fpr": {
+        "raw_moments": 0.5896666666666667,
+        "local_differential": 0.114,
+        "local_peak": 0.9833333333333333,
+        "local_energy": 0.43633333333333335,
+        "top_k": 1.0,
+        "full_spectrum": 0.9986666666666667
+      },
+      "tpr_common_vs_independent_packets_at_1pct_fpr": {
+        "raw_moments": 0.16666666666666666,
+        "local_differential": 0.03833333333333333,
+        "local_peak": 0.016,
+        "local_energy": 0.012,
+        "top_k": 0.9846666666666667,
+        "full_spectrum": 0.9836666666666667
+      }
+    },
+    {
+      "post_dechirp_energy_db": 9,
+      "per_sample_snr_db": -12.072099696478684,
+      "tpr_vs_noise_at_1pct_fpr": {
+        "raw_moments": 1.0,
+        "local_differential": 0.957,
+        "local_peak": 1.0,
+        "local_energy": 0.9903333333333333,
+        "top_k": 1.0,
+        "full_spectrum": 1.0
+      },
+      "tpr_common_vs_independent_packets_at_1pct_fpr": {
+        "raw_moments": 1.0,
+        "local_differential": 0.6913333333333334,
+        "local_peak": 0.010666666666666666,
+        "local_energy": 0.011,
+        "top_k": 1.0,
+        "full_spectrum": 1.0
+      }
+    },
+    {
+      "post_dechirp_energy_db": 12,
+      "per_sample_snr_db": -9.072099696478684,
+      "tpr_vs_noise_at_1pct_fpr": {
+        "raw_moments": 1.0,
+        "local_differential": 1.0,
+        "local_peak": 1.0,
+        "local_energy": 1.0,
+        "top_k": 1.0,
+        "full_spectrum": 1.0
+      },
+      "tpr_common_vs_independent_packets_at_1pct_fpr": {
+        "raw_moments": 1.0,
+        "local_differential": 1.0,
+        "local_peak": 0.013333333333333334,
+        "local_energy": 0.011,
+        "top_k": 1.0,
+        "full_spectrum": 1.0
+      }
+    }
+  ],
+  "common_transmission_budget_bits": 3072,
+  "differential_padding_bits": 128,
+  "top_k_bits_per_gateway": 3072,
+  "correlation_fourier_identity_max_error": 7.275957614183426e-12
+}

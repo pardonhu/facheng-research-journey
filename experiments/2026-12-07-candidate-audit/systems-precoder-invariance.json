@@ -1,0 +1,20 @@
+{
+  "kind": "noiseless algebraic premise test; no NR, learning, timing, or throughput experiment",
+  "seed": 20261207,
+  "trials": 100,
+  "full_rank_unitary": {
+    "max_stacked_gram_error": 6.853232009478871e-15,
+    "max_ordinary_procrustes_residual": 3.2318284780388655e-15,
+    "min_raw_coordinate_distance": 3.2443486919506412
+  },
+  "physical_delay_change": {
+    "max_per_frequency_gram_difference": 1.6662452259727055e-16,
+    "stacked_gram_difference": 3.3030852843966896,
+    "ordinary_procrustes_residual": 1.1642145971859725
+  },
+  "rank_one_beam_change_same_physical_channel": {
+    "gram_difference": 1.0332473082471592,
+    "conclusion": "invariance fails for changing rank-restricted precoding subspaces"
+  },
+  "decision": "Premise verified only for common full-rank unitary transforms; ordinary Procrustes already solves nuisance removal. No candidate algorithmic advantage established."
+}

@@ -178,9 +178,17 @@
 
 | 编号与日期 | 研究问题 | 方向 | 本次新增与状态 |
 | --- | --- | --- | --- |
-| [2026-12-06-I25](2026-12-06.md#idea-25) | 头部位置未定时，能否通过动作等价解析和概率界提前分流 | FastSET、可编程无线接收机 | 精确小码存在74/1000个动作先可判样本；函数计算、语义因子与部分译码已有近邻，低成本状态表示及同预算优势待验证 |
-| [2026-12-06-I26](2026-12-06.md#idea-26) | 标签携带一致区域片编号，能否减少动态区域交付的完整成本 | 低功耗通信与感知交叉 | 理想模型排除跨片混配，补动态区域反例；普通正交码打平、功率分摊与二值开关尚未过关，列高风险首验假设 |
+| [2026-12-06-I25](2026-12-06.md#idea-25) | 头部位置未定时，能否通过动作等价解析和概率界提前分流 | FastSET、可编程无线接收机 | 12月6日有74/1000个动作先可判样本；[12月7日同信息首验](2026-12-07-systems.md)：候选与普通精确trellis逐状态、逐转移相同，均338次边运算；撤下当前算法贡献 |
+| [2026-12-06-I26](2026-12-06.md#idea-26) | 标签携带一致区域片编号，能否减少动态区域交付的完整成本 | 低功耗通信与感知交叉 | 12月6日保留高风险假设；[12月7日二值开关首验](2026-12-07-sensing.md)：补齐最弱片目标频率能量需约10.21芯片、整块重复需12，扫描为8；淘汰当前硬限幅构造的加速预期，未排除所有区域码 |
 | [2026-12-06-I27](2026-12-06.md#idea-27) | 数据前缀诊断或多链路接收门控能否形成新机制 | 实时无线组网、UWB | 当前机制淘汰：完整联合DP与普通树同为0.81；PARIS、Shuffle、CAST已有关键动作，未得到独立新增机制 |
+
+[12月7日重新读近邻并首验](2026-12-07.md)：尚未找齐三个达到要求的新方案。I28保留为物理观测接口首验，已有非线性辨识和普通联合最小二乘覆盖其数学工具；I29、I30不推荐为新机制。追加筛查多网关摘要与UWB错误恢复，结果见当日记录，未用这些问题储备补足推荐数量。
+
+| 编号与日期 | 研究问题 | 方向 | 本次新增与状态 |
+| --- | --- | --- | --- |
+| [2026-12-07-I28](2026-12-07.md#idea-28) | 辅助负载同时改变两程时，如何在目标尚未上电前识别其收能变化 | 无源组网、无线供能与感知 | 保留物理接口首验；有限模型可拟合，普通联合非线性LS同样有效，真实谐波可测性、负载背景及启动收益待测 |
+| [2026-12-07-I29](2026-12-07.md#idea-29) | 如何区分预编码变化与需要训练的物理环境变化 | FastSET、可适应接收机 | 问题储备；普通Procrustes覆盖当前满秩旋转构造，尚无独立方法增量 |
+| [2026-12-07-I30](2026-12-07.md#idea-30) | 已知新旧测量差分后，旧包软信息能否帮助恢复最新值 | 无线数据新鲜度、可靠交付 | 当前信息增益主张淘汰；600个小码样本与同信息IR后验和决策等价 |
 
 ## 耗时与用量测量
 
@@ -306,11 +314,18 @@
 | [2026-12-04](2026-12-04.md) | MoiréVib、Delta（2篇新主会）；三候选直接近邻专项阅读 | 第二观测的职责、整体与分组指标、组件对照、查询的决策对象 | 英文改稿与图文方案、六项写作案例；参考交接、增益干预和采样歧义的可复算检查 |
 | [2026-12-05](2026-12-05.md) | Press2Muscle、AirTouch、Asteroid、AdaptQNet（4篇新主会） | 替代解释、控制动作与输出、完整成本、恢复取舍与公式实际作用 | 八条改稿案例、完整英文与图文练习、三项表达；三个候选经精确枚举、下界或等观测反例撤下当前构造 |
 | [2026-12-06](2026-12-06.md) | Serena（1篇新主会）；接收机、区域通信及UWB的直接近邻专项阅读 | 决策与完整恢复、区域与符号指标、同信息比较、动作及成本 | 八条写作案例、英文与图文练习、三个可复算脚本；I25/I26保留首验假设，I27淘汰当前构造 |
+| [2026-12-07](2026-12-07.md) | Satellite COTS、OFDM Wi-Fi Backscatter、GBR-CC（3篇新主会）；研究候选直接近邻专项 | 实验接续、两程辨识、失败分母、同信息与同资源比较 | 六条写作案例、完整英文训练、三项表达；I25/I26当前构造撤下；I28保留物理首验，尚未找齐三个新方案 |
 
 ## 改稿案例检索
 
 | 维度 | 适用章节 | 改稿触发条件 | 具体改法 | 案例与来源 | 适用边界 |
 | --- | --- | --- | --- | --- | --- |
+| 实验接续、结论可信度 | Evaluation、持续运行 | 单次性能接近被写成完整平台可靠 | 从短任务未回答的持续时间出发，分开延长任务和增加并行设备，再限定结论范围 | [Satellite COTS](2026-12-07-systems.md)，§3.1–3.2，PDF pp.6–8，Fig.3–6 | 设备温度限制不迁移为其他平台常数；建议调度不等于实现收益 |
+| 图文解释、指标定义 | 能耗、在线适应开销 | 瞬时峰值替代长期负担，跨图分母不一致 | 共用事件时间线，分别给瞬时量、累计量和完成量，核对单位及统计窗口 | [Satellite COTS](2026-12-07-systems.md)，§4.1–4.2，PDF pp.10–12，Fig.11–14 | 原Fig.13标题与横轴有冲突，未另算日均量；迁移需要同窗数据 |
+| 篇章衔接、实验设计 | Design、Evaluation | 方法给出容限，实验泛称鲁棒性 | 用方法留下的失效条件作实验首句，说明操纵变量和读数，再与容限比较 | [OFDM Wi-Fi Backscatter](2026-12-07-sensing.md)，§3.3.2→§5.5，PDF pp.8、12–13 | 名义规格与实测分开，成功检测前提进入结论 |
+| 指标定义、图文可信度 | Evaluation、Discussion | 成功样本的低延迟掩盖完全失败工况 | 同横轴并列全部尝试的成功率与条件延迟，标出无延迟样本的失败条件 | [OFDM Wi-Fi Backscatter](2026-12-07-sensing.md)，Fig.17b及PDF p.13 | 延迟与成功率各自标分母；不凭缺失值推造时延 |
+| 实验设计、篇章衔接 | 信号验证与系统比较 | 用最终时延直接证明诊断量准确 | 先与独立状态比较，再固定策略替换估计和参考状态，最后报告完整批次分母 | [GBR-CC](2026-12-07-wireless.md)，§3–5 | 原文相关性与原创分因实验区分；真实状态缺失需标明 |
+| 图文搭配、可信度 | 时序图与结果解释 | 反馈可得时间不清，图注只列变量 | 同轴对齐请求、服务、事件和动作，正文区分状态误差与动作后果 | [GBR-CC](2026-12-07-wireless.md)，PDF pp.6、10及原创四层图文练习 | 原创图尚无实测数据；原图反向横轴与面板刻度分别核对 |
 | 结果解释、指标定义 | 参数与消融 | 用一个performance概括相反变化 | 同配置并列可靠性与空间范围，解释增加约束的代价 | [Serena SER-01](2026-12-06-serena.md)，§5.2、图20、表1 | 保留共同配置、测量范围和统计单位 |
 | 成本核算、证据可信度 | 实现与实验总结 | 组件数字或仿真速率替代应用成本 | 区分组件、整机和区域覆盖周期，核对单位与计算输入 | [Serena SER-02](2026-12-06-serena.md)，§4.2、§5.2.4、§5.4 | 算术检查不代替实测，格点不代表连续空间 |
 | 实验过渡、图文解释 | Evaluation、组件代价 | 总体吞吐后堆消融而未交代问题 | 改变一种内容结构，连接机制开销和最终吞吐，解释负载依赖 | [Hades近邻阅读](2026-12-06-systems.md)，§6.1、§6.3、图10 | 共同业务与资源；原图不证明新候选 |
@@ -1122,6 +1137,26 @@
 
 | 收录日期 | 会议 | 论文 | DOI 或会议索引 |
 | --- | --- | --- | --- |
+| [2026-12-07](2026-12-07-systems.md) | MobiCom 2024 | Deciphering the Enigma of Satellite Computing with COTS Devices: Measurement and Analysis | [10.1145/3636534.3649371](https://doi.org/10.1145/3636534.3649371) |
+| [2026-12-07](2026-12-07-sensing.md) | MobiCom 2024 | Pushing the Throughput Limit of OFDM-based Wi-Fi Backscatter Communication | [10.1145/3636534.3690672](https://doi.org/10.1145/3636534.3690672) |
+| [2026-12-07](2026-12-07-wireless.md) | SIGCOMM 2026 | Synchronizing with the Scheduler: Dual-Loop Congestion Control for 5G Uplink on Commodity Devices | [10.1145/3789240.3829199](https://doi.org/10.1145/3789240.3829199) |
+| [2026-12-07](2026-12-07-sensing.md) | 2026预印本；直接近邻 | Tags Helping Tags: Coordination-Free Power Boosting for Battery-less Backscatter Networks | [arXiv:2611.08803v1](https://arxiv.org/abs/2611.08803v1) |
+| [2026-12-07](2026-12-07-sensing.md) | IEEE TMTT 2021；直接近邻 | Second Harmonic Exploitation for High-Efficiency Wireless Power Transfer Using Duplexing Rectenna | [10.1109/TMTT.2020.3039604](https://doi.org/10.1109/TMTT.2020.3039604) |
+| [2026-12-07](2026-12-07-receiver-candidate.md) | 2024作者稿；直接近邻 | Design of a Standard-Compliant Real-Time Neural Receiver for 5G NR | [arXiv:2409.02912](https://arxiv.org/abs/2409.02912) |
+| [2026-12-07](2026-12-07-receiver-candidate.md) | GLOBECOM 2025接受稿；直接近邻 | ReQuestNet: A Foundational Learning model for Channel Estimation | [arXiv:2508.08790](https://arxiv.org/abs/2508.08790) |
+| [2026-12-07](2026-12-07-receiver-candidate.md) | 2026预印本；直接近邻 | ReFLEX: Length-Generalizable CSI Denoising for MIMO-OFDM via Relative-Frequency Bias | [arXiv:2606.00263](https://arxiv.org/abs/2606.00263) |
+| [2026-12-07](2026-12-07-receiver-candidate.md) | INFOCOM 2026作者接受稿；直接近邻 | BANDWEAVE: Enhanced Channel Estimation in MIMO Networks with Multi-Band Fusion | [作者全文](https://mentis.info/wp-content/uploads/2026/01/Band_Fusion_INFOCOM_2026_mentis.pdf) |
+| [2026-12-07](2026-12-07-wireless-candidates.md) | SEC 2023；直接近邻 | Octopus | [10.1145/3583740.3628438](https://doi.org/10.1145/3583740.3628438) |
+| [2026-12-07](2026-12-07-wireless-candidates.md) | IEEE Communications Letters 2021；直接近邻 | Hidden Markov Model-Based Encoding for Time-Correlated IoT Sources | [10.1109/LCOMM.2020.3044210](https://doi.org/10.1109/LCOMM.2020.3044210) |
+| [2026-12-07](2026-12-07-wireless-candidates.md) | 作者全文；直接近邻 | Adaptive Cross-Packet HARQ | [arXiv:1606.05182](https://arxiv.org/abs/1606.05182) |
+| [2026-12-07](2026-12-07-wireless-candidates.md) | IEEE Communications Letters 2021；直接近邻 | Variable Length Differential Encoding for Real-Time Status Updates | [10.1109/LCOMM.2020.3045850](https://doi.org/10.1109/LCOMM.2020.3045850) |
+| [2026-12-07](2026-12-07-wireless-candidates.md) | IEEE TWC 2024；直接近邻 | Hybrid Automatic Repeat Request for Downlink Rate-Splitting Multiple Access | [10.1109/TWC.2024.3427708](https://doi.org/10.1109/TWC.2024.3427708) |
+| [2026-12-07](2026-12-07-sensing.md) | Remote Sensing 2021；直接近邻 | On Dispersion and Multipath Effects in Harmonic Radar Imaging Applications | [10.3390/rs13245013](https://doi.org/10.3390/rs13245013) |
+| [2026-12-07](2026-12-07-sensing.md) | 2021预印本；直接近邻 | Linear Channel Estimation Based on a Low-Bandwidth Observation Channel with Unknown Response | [arXiv:2110.07776v1](https://arxiv.org/abs/2110.07776v1) |
+| [2026-12-07](2026-12-07-systems-candidate-v2.md) | IPSN 2018；直接近邻 | Charm: Exploiting Geographical Diversity Through Coherent Combining in Low-Power Wide-Area Networks | [10.1109/IPSN.2018.00013](https://doi.org/10.1109/IPSN.2018.00013) |
+| [2026-12-07](2026-12-07-systems-candidate-v2.md) | NSDI 2024；直接近邻专项 | Cloud-LoRa: Enabling Cloud Radio Access LoRa Networks Using Reinforcement Learning Based Bandwidth-Adaptive Compression | [正式论文入口](https://www.usenix.org/conference/nsdi24/presentation/shahid) |
+| [2026-12-07](2026-12-07-systems-candidate-v2.md) | MobiCom 2020作者稿；直接近邻 | Nephalai: Towards LPWAN C-RAN with Physical Layer Compression | [arXiv:2008.02599](https://arxiv.org/abs/2008.02599) |
+| [2026-12-07](2026-12-07-wireless-candidate-v2.md) | SenSys 2024；直接近邻专项 | Understanding Concurrent Transmissions over Ultra-Wideband Complex Channels | [10.1145/3666025.3699372](https://doi.org/10.1145/3666025.3699372) |
 | [2026-12-06](2026-12-06-serena.md) | MobiCom 2026 | Spatially Selective Radar Backscatter Communication（Serena） | [10.1145/3795866.3796675](https://doi.org/10.1145/3795866.3796675) |
 | [2026-12-06](2026-12-06-systems.md) | 预印本；直接近邻 | Hades: Hierarchical Adaptable Decoding for Efficient and Elastic vRAN | [arXiv:2502.00603v1](https://arxiv.org/abs/2502.00603v1) |
 | [2026-12-06](2026-12-06-wireless.md) | ICNP 2014；直接近邻 | Exploiting Sender-Based Link Correlation in Wireless Sensor Networks | [10.1109/ICNP.2014.67](https://doi.org/10.1109/ICNP.2014.67) |
