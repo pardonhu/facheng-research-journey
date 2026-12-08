@@ -190,6 +190,14 @@
 | [2026-12-07-I29](2026-12-07.md#idea-29) | 如何区分预编码变化与需要训练的物理环境变化 | FastSET、可适应接收机 | 问题储备；普通Procrustes覆盖当前满秩旋转构造，尚无独立方法增量 |
 | [2026-12-07-I30](2026-12-07.md#idea-30) | 已知新旧测量差分后，旧包软信息能否帮助恢复最新值 | 无线数据新鲜度、可靠交付 | 当前信息增益主张淘汰；600个小码样本与同信息IR后验和决策等价 |
 
+[12月8日研读与候选推进](2026-12-08.md)：四篇新主会、八条改稿案例。I28新增成对背景检查；另外两项经直接近邻和同信息比较淘汰当前版本。
+
+| 编号与日期 | 研究问题 | 方向 | 本次新增与状态 |
+| --- | --- | --- | --- |
+| [I28，2026-12-08推进](2026-12-08.md#idea-28) | 目标尚未上电时，怎样区分目标谐波与辅助负载相关背景 | 无源组网、无线供能与感知 | 保留物理接口首验；同50例原对照仅加入背景，主模型β=.30平均供能损失2.939%，2例比吸收态更差；首验背景稳定性及标定代价 |
+| [2026-12-08-I31](2026-12-08.md#idea-31) | 漏听调度的节点能否凭补发请求重新取得发送资格 | 可靠组网、恢复协议 | 淘汰当前机制；同信息普通自包含grant覆盖提议，128种布尔状态决策相同；真实故障尚未证实 |
+| [2026-12-08-I32](2026-12-08.md#idea-32) | 共享感知主干升级后如何保留旧任务模块 | 资源受限感知、持续适应 | 淘汰当前兼容映射版本；BCT、TaCA、A4A覆盖直接方法，需先有项目退化和超出现有方法的反例 |
+
 ## 耗时与用量测量
 
 后续每批记录检索开始、正文与图表核对、练习完成和上传结束的时间；如并行处理，分别区分单篇经过时间与整批总时间。记录所选重点和完成程度，使不同批次可比较，不把未实测的时间填成实际值。
@@ -315,11 +323,20 @@
 | [2026-12-05](2026-12-05.md) | Press2Muscle、AirTouch、Asteroid、AdaptQNet（4篇新主会） | 替代解释、控制动作与输出、完整成本、恢复取舍与公式实际作用 | 八条改稿案例、完整英文与图文练习、三项表达；三个候选经精确枚举、下界或等观测反例撤下当前构造 |
 | [2026-12-06](2026-12-06.md) | Serena（1篇新主会）；接收机、区域通信及UWB的直接近邻专项阅读 | 决策与完整恢复、区域与符号指标、同信息比较、动作及成本 | 八条写作案例、英文与图文练习、三个可复算脚本；I25/I26保留首验假设，I27淘汰当前构造 |
 | [2026-12-07](2026-12-07.md) | Satellite COTS、OFDM Wi-Fi Backscatter、GBR-CC（3篇新主会）；研究候选直接近邻专项 | 实验接续、两程辨识、失败分母、同信息与同资源比较 | 六条写作案例、完整英文训练、三项表达；I25/I26当前构造撤下；I28保留物理首验，尚未找齐三个新方案 |
+| [2026-12-08](2026-12-08.md) | NIRF、M4、M911-Verifier、ParallelSFL（4篇新主会） | 实验之间的问题衔接、状态解释、任务分母、实测与条件估计 | 五组完整英文改稿、原创图文、三项表达、八条案例；I28推进背景首验，I31/I32当前版本淘汰 |
 
 ## 改稿案例检索
 
 | 维度 | 适用章节 | 改稿触发条件 | 具体改法 | 案例与来源 | 适用边界 |
 | --- | --- | --- | --- | --- | --- |
+| 篇章衔接、实验归因 | Evaluation / Ablation | 删除模块后只报告总性能下降，读者不知道各模块负责什么 | 先写该模块针对的失败，再选择对应的漏检、错误接受或任务完成指标，解释如何影响最终使用 | [NIRF](2026-12-08-sensing.md)；NIRF §5.2–5.3、§6.3，印刷 pp.625–628、Fig.11；本笔记 I28 改稿 | 单一设备消融不自动代表所有设备；同一输入、预算和分母分别写清 |
+| 图文搭配、指标可信度 | Setup / Results / Discussion | 实物、参数与失败结果无法对齐，或小拟合误差被当作任务成功 | 统一对象编号连接照片、属性与逐对象结果；另报实际任务量和关键失败例 | [NIRF](2026-12-08-sensing.md)；NIRF Figs.19–22、§6.1、§8，pp.627、630–632；I28 第49例 | 学习图文组织方法；同场景重建、跨场景复用与计划中部署分开；不同误报分母不互换 |
+| 实验论证、指标定义 | Evaluation资源与规模实验 | 用模型常驻数量或参数复用直接说明并发吞吐、执行效率 | 按“固定成本随任务数摊薄—完整执行代价”组织相邻实验，分别写清对象、分母与计时范围 | [M4](2026-12-08-systems.md)；M4 §4.5，第11页图11–12；本页英文练习 | 存储模型只用于解释存储；并发性能需要请求调度与实际吞吐数据 |
+| 图文配合、证据可信度 | Evaluation硬件比较、Discussion | 将条件投影与设备测量合写成一个性能结论 | 图中独立标识估计，正文先写测得什么，再交代推算输入与假设，末句对应各自证据 | [M4](2026-12-08-systems.md)；M4 §4.5，第11页图13；本页原创引图组 | 迁移倍率的有效性待直接测量；不把估计值用于证明已完成部署 |
+| 实验论证、状态级解释 | Evaluation / Diagnosis | 只有最终失败或延迟，原因被笼统写成信号不稳定 | 对齐接收、准入、发出与交付事件；给出竞争解释，再只改变被怀疑的状态条件 | [M911](2026-12-08-wireless.md)；本文重点一；M911 §7、图11，pp.10–11；§9.1，pp.12–13 | 状态轨迹只支持对应机制；网络收益需完整批次指标与同资源强基线 |
+| 指标定义、图文可信度 | Evaluation / Reliability | 截止时间被当成完成时间；模型、替代实验和现场验证混写 | 定义计时终点；将窗口内未完成单列；同时报告全部尝试数与完成分布；逐项标明验证类型 | [M911](2026-12-08-wireless.md)；本文重点二；M911 §4，p.6；表2，p.7；§6.1，pp.8–9 | 不能将原始记录中没有的事件或删失标记写成已测；300条记录仍是3个实体叶节点 |
+| 指标定义、实验衔接 | Evaluation、端到端任务成本 | 局部字节或等待减少被直接写成总收益 | 先固定共同完成标准，计入所有参与链路，再用内部量解释总时间与总通信量 | [ParallelSFL](2026-12-08-parallelsfl.md)；ParallelSFL §5.1–5.2，PDF pp.9–12，Fig.4–7 | 原文忽略监测成本；在新系统中需要重新计量，不能沿用“可忽略”假设 |
+| 可信度、图文搭配 | Ablation、Scalability | 顺序添加组件被写成完整归因，仿真被混入实测 | 列清每个配置保留的组件；在图注同步注明仿真与工作量变化；交互结论需补第四配置 | [ParallelSFL](2026-12-08-parallelsfl.md)；ParallelSFL §5.4–5.5，PDF pp.12–13，Fig.9–10 | 80台硬件与100–400节点仿真分开；更多节点同时更多样本不是固定工作量扩展 |
 | 实验接续、结论可信度 | Evaluation、持续运行 | 单次性能接近被写成完整平台可靠 | 从短任务未回答的持续时间出发，分开延长任务和增加并行设备，再限定结论范围 | [Satellite COTS](2026-12-07-systems.md)，§3.1–3.2，PDF pp.6–8，Fig.3–6 | 设备温度限制不迁移为其他平台常数；建议调度不等于实现收益 |
 | 图文解释、指标定义 | 能耗、在线适应开销 | 瞬时峰值替代长期负担，跨图分母不一致 | 共用事件时间线，分别给瞬时量、累计量和完成量，核对单位及统计窗口 | [Satellite COTS](2026-12-07-systems.md)，§4.1–4.2，PDF pp.10–12，Fig.11–14 | 原Fig.13标题与横轴有冲突，未另算日均量；迁移需要同窗数据 |
 | 篇章衔接、实验设计 | Design、Evaluation | 方法给出容限，实验泛称鲁棒性 | 用方法留下的失效条件作实验首句，说明操纵变量和读数，再与容限比较 | [OFDM Wi-Fi Backscatter](2026-12-07-sensing.md)，§3.3.2→§5.5，PDF pp.8、12–13 | 名义规格与实测分开，成功检测前提进入结论 |
@@ -1137,6 +1154,15 @@
 
 | 收录日期 | 会议 | 论文 | DOI 或会议索引 |
 | --- | --- | --- | --- |
+| [2026-12-08](2026-12-08-sensing.md) | MobiCom 2025 | NIRF: Detecting Cameras That Hide Behind Screen | [10.1145/3680207.3723496](https://doi.org/10.1145/3680207.3723496) |
+| [2026-12-08](2026-12-08-systems.md) | MobiCom 2024 | Mobile Foundation Model as Firmware | [10.1145/3636534.3649361](https://doi.org/10.1145/3636534.3649361) |
+| [2026-12-08](2026-12-08-wireless.md) | MobiCom 2024 | Uncovering Problematic Designs Hindering Ubiquitous Cellular Emergency Services Access | [10.1145/3636534.3690704](https://doi.org/10.1145/3636534.3690704) |
+| [2026-12-08](2026-12-08-parallelsfl.md) | MobiCom 2024 | ParallelSFL: A Novel Split Federated Learning Framework Tackling Heterogeneity Issues | [10.1145/3636534.3690665](https://doi.org/10.1145/3636534.3690665) |
+| [2026-12-08](2026-12-08-systems.md) | CVPR 2020；直接近邻 | Towards Backward-Compatible Representation Learning | [一手来源](https://openaccess.thecvf.com/content_CVPR_2020/papers/Shen_Towards_Backward-Compatible_Representation_Learning_CVPR_2020_paper.pdf) |
+| [2026-12-08](2026-12-08-systems.md) | 2023作者稿；直接近邻 | TaCA: Upgrading Your Visual Foundation Model with Task-agnostic Compatible Adapter | [一手来源](https://arxiv.org/abs/2306.12642) |
+| [2026-12-08](2026-12-08-systems.md) | CVPR 2025；直接近邻 | A4A: Adapter for Adapter Transfer via All-for-All Mapping for Cross-Architecture Models | [一手来源](https://openaccess.thecvf.com/content/CVPR2025/papers/Tu_A4A_Adapter_for_Adapter_Transfer_via_All-for-All_Mapping_for_Cross-Architecture_CVPR_2025_paper.pdf) |
+| [2026-12-08](2026-12-08-wireless.md) | SenSys 2012；直接近邻 | Low-Power Wireless Bus | [一手来源](https://web.stanford.edu/class/cs240e/papers/FZMT2012.pdf) |
+| [2026-12-08](2026-12-08-wireless.md) | IPSN 2018；直接近邻 | Interference-Resilient Ultra-Low Power Aperiodic Data Collection | [一手来源](https://ipsn.acm.org/2018/program.html) |
 | [2026-12-07](2026-12-07-systems.md) | MobiCom 2024 | Deciphering the Enigma of Satellite Computing with COTS Devices: Measurement and Analysis | [10.1145/3636534.3649371](https://doi.org/10.1145/3636534.3649371) |
 | [2026-12-07](2026-12-07-sensing.md) | MobiCom 2024 | Pushing the Throughput Limit of OFDM-based Wi-Fi Backscatter Communication | [10.1145/3636534.3690672](https://doi.org/10.1145/3636534.3690672) |
 | [2026-12-07](2026-12-07-wireless.md) | SIGCOMM 2026 | Synchronizing with the Scheduler: Dual-Loop Congestion Control for 5G Uplink on Commodity Devices | [10.1145/3789240.3829199](https://doi.org/10.1145/3789240.3829199) |

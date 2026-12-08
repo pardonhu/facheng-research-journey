@@ -1,0 +1,20 @@
+{
+  "model": "original Boolean admission model; no RF, timing or firmware measurement",
+  "cases": 128,
+  "old_schedule_gated_accepts": 1,
+  "ordinary_self_contained_accepts": 2,
+  "recovery_intent_accepts": 2,
+  "differences_from_strong_baseline": [],
+  "improvement_cases_against_weak_gate": [
+    {
+      "request_heard": true,
+      "crc_ok": true,
+      "epoch_matches": true,
+      "leaf_matches": true,
+      "time_valid": true,
+      "data_available": true,
+      "old_schedule_received": false
+    }
+  ],
+  "decision": "reject current mechanism: equal decisions under identical information"
+}
