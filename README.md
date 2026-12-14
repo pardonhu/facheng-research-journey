@@ -20,6 +20,10 @@
 
 ## 科研协作复盘
 
+- [每次开始工作前，先读这几条科研笔记](docs/科研笔记/新对话必读.md)
+- [一次换机为什么耗掉了本该用来睡觉的时间](docs/科研笔记/本人跨机交接复盘.md)
+- [UWB 广播升级，单板成功为什么还会耽误整批](docs/科研笔记/UWB广播升级复盘.md)
+
 - [FastSET 转期刊复盘](docs/fastset-journal-retrospective/README.md)
 - [RFDT 组会 PPT 复盘](docs/rfdt-ppt-retrospective/README.md)
 - [复盘专题与常用清单](docs/科研协作复盘.md)
