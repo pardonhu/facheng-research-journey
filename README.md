@@ -24,6 +24,7 @@
 
 - [一次换机为什么耗掉了本该用来睡觉的时间](docs/科研笔记/本人跨机交接复盘.md)
 - [UWB 广播升级，单板成功为什么还会耽误整批](docs/科研笔记/UWB广播升级复盘.md)
+- [换了好几个频点，为什么总是差同一块板？](docs/科研笔记/跳频与自适应中继复盘.md)
 
 - [FastSET 转期刊复盘](docs/fastset-journal-retrospective/README.md)
 - [RFDT 组会 PPT 复盘](docs/rfdt-ppt-retrospective/README.md)
